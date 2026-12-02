@@ -1,8 +1,8 @@
 {
   "meta": {
-    "date": "20261201",
-    "dateDisplay": "12月（截至1日）",
-    "fetchedAt": "2026-12-01T09:01:25.786Z",
+    "date": "20261202",
+    "dateDisplay": "12月（截至2日）",
+    "fetchedAt": "2026-12-02T09:01:22.468Z",
     "source": "Naver Finance / Multi-source v3",
     "updateCount": 6
   },
@@ -10,26 +10,17 @@
     "code": "462870",
     "name": "Shift Up",
     "color": "#ff6b9d",
-    "price": "26,700",
-    "previousClose": "27,300",
-    "high": "27,350",
+    "price": "27,700",
+    "previousClose": "26,700",
+    "high": "27,700",
     "low": "26,550",
-    "change": "-600",
-    "changePercent": "-2.20%",
-    "changeClass": "down",
+    "change": "1,000",
+    "changePercent": "+3.75%",
+    "changeClass": "up",
     "per": "N/A",
     "pbr": "-",
     "marketCap": "-",
     "_allHistory": [
-      {
-        "date": "20260805",
-        "open": 32750,
-        "high": 33450,
-        "low": 31900,
-        "close": 32300,
-        "volume": 53893,
-        "foreignRate": 37.1
-      },
       {
         "date": "20260806",
         "open": 32000,
@@ -728,7 +719,7 @@
         "open": 27550,
         "high": 27800,
         "low": 27000,
-        "close": 27300,
+        "close": 27400,
         "volume": 33101,
         "foreignRate": 36.76
       },
@@ -738,8 +729,17 @@
         "high": 27350,
         "low": 26550,
         "close": 26700,
-        "volume": 43954,
-        "foreignRate": 36.76
+        "volume": 43963,
+        "foreignRate": 36.74
+      },
+      {
+        "date": "20261202",
+        "open": 27000,
+        "high": 27700,
+        "low": 26550,
+        "close": 27700,
+        "volume": 38014,
+        "foreignRate": 36.74
       }
     ]
   },
@@ -748,35 +748,35 @@
       "code": "225570",
       "name": "Nexon Games",
       "color": "#22c55e",
-      "price": "7,260",
-      "change": "-2.94%",
-      "changeClass": "down",
+      "price": "7,410",
+      "change": "+2.07%",
+      "changeClass": "up",
       "per": "N/A"
     },
     {
       "code": "251270",
       "name": "Netmarble",
       "color": "#ef4444",
-      "price": "30,600",
-      "change": "-4.67%",
-      "changeClass": "down",
+      "price": "31,150",
+      "change": "+1.80%",
+      "changeClass": "up",
       "per": "N/A"
     },
     {
       "code": "036570",
       "name": "NC",
       "color": "#3b82f6",
-      "price": "185,300",
-      "change": "-1.54%",
-      "changeClass": "down",
+      "price": "188,900",
+      "change": "+1.94%",
+      "changeClass": "up",
       "per": "N/A"
     },
     {
       "code": "259960",
       "name": "Krafton",
       "color": "#f59e0b",
-      "price": "207,500",
-      "change": "-0.95%",
+      "price": "202,000",
+      "change": "-2.65%",
       "changeClass": "down",
       "per": "N/A"
     },
@@ -784,9 +784,9 @@
       "code": "263750",
       "name": "Pearl Abyss",
       "color": "#ec4899",
-      "price": "30,500",
-      "change": "-2.24%",
-      "changeClass": "down",
+      "price": "32,250",
+      "change": "+5.74%",
+      "changeClass": "up",
       "per": "N/A"
     }
   ],
@@ -895,30 +895,35 @@
     {
       "date": "20261130",
       "label": "11/30",
-      "price": 27300
+      "price": 27400
     },
     {
       "date": "20261201",
       "label": "12/1",
       "price": 26700
+    },
+    {
+      "date": "20261202",
+      "label": "12/2",
+      "price": 27700
     }
   ],
   "indices": [
     {
       "code": "KOSPI",
       "name": "KOSPI",
-      "price": "5284.58",
-      "change": "63.41",
-      "changePercent": "1.21",
+      "price": "5348.86",
+      "change": "64.28",
+      "changePercent": "1.22",
       "changeClass": "up"
     },
     {
       "code": "KOSDAQ",
       "name": "KOSDAQ",
-      "price": "731.72",
-      "change": "-4.83",
-      "changePercent": "-0.66",
-      "changeClass": "down"
+      "price": "732.20",
+      "change": "0.48",
+      "changePercent": "0.07",
+      "changeClass": "up"
     }
   ]
 }
