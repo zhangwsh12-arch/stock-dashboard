@@ -1,39 +1,26 @@
 {
   "meta": {
-    "date": "20261211",
-    "dateDisplay": "12月（截至11日）",
-    "fetchedAt": "2026-12-11T09:01:26.718Z",
+    "date": "20261214",
+    "dateDisplay": "12月（截至14日）",
+    "fetchedAt": "2026-12-14T09:01:26.837Z",
     "source": "Naver Finance / Multi-source v3",
-    "updateCount": 6,
-    "provisional": [
-      "225570",
-      "251270"
-    ]
+    "updateCount": 6
   },
   "shiftUp": {
     "code": "462870",
     "name": "Shift Up",
     "color": "#ff6b9d",
-    "price": "27,550",
-    "previousClose": "28,650",
-    "high": "29,800",
-    "low": "27,500",
-    "change": "-1,100",
-    "changePercent": "-3.84%",
-    "changeClass": "down",
+    "price": "29,900",
+    "previousClose": "27,550",
+    "high": "30,700",
+    "low": "27,900",
+    "change": "2,350",
+    "changePercent": "+8.53%",
+    "changeClass": "up",
     "per": "N/A",
     "pbr": "-",
     "marketCap": "-",
     "_allHistory": [
-      {
-        "date": "20260818",
-        "open": 31700,
-        "high": 31950,
-        "low": 30950,
-        "close": 31700,
-        "volume": 56819,
-        "foreignRate": 36.99
-      },
       {
         "date": "20260819",
         "open": 31150,
@@ -732,7 +719,7 @@
         "open": 29000,
         "high": 29500,
         "low": 28250,
-        "close": 28650,
+        "close": 28950,
         "volume": 32810,
         "foreignRate": 36.88
       },
@@ -742,8 +729,17 @@
         "high": 29800,
         "low": 27500,
         "close": 27550,
-        "volume": 74678,
-        "foreignRate": 36.88
+        "volume": 74901,
+        "foreignRate": 36.9
+      },
+      {
+        "date": "20261214",
+        "open": 27900,
+        "high": 30700,
+        "low": 27900,
+        "close": 29900,
+        "volume": 126780,
+        "foreignRate": 36.9
       }
     ]
   },
@@ -752,45 +748,45 @@
       "code": "225570",
       "name": "Nexon Games",
       "color": "#22c55e",
-      "price": "7,380",
-      "change": "-2.89%",
-      "changeClass": "down",
+      "price": "7,720",
+      "change": "+4.61%",
+      "changeClass": "up",
       "per": "N/A"
     },
     {
       "code": "251270",
       "name": "Netmarble",
       "color": "#ef4444",
-      "price": "31,550",
-      "change": "-3.96%",
-      "changeClass": "down",
+      "price": "32,750",
+      "change": "+3.80%",
+      "changeClass": "up",
       "per": "N/A"
     },
     {
       "code": "036570",
       "name": "NC",
       "color": "#3b82f6",
-      "price": "184,500",
-      "change": "-2.95%",
-      "changeClass": "down",
+      "price": "192,300",
+      "change": "+4.23%",
+      "changeClass": "up",
       "per": "N/A"
     },
     {
       "code": "259960",
       "name": "Krafton",
       "color": "#f59e0b",
-      "price": "198,700",
-      "change": "-1.39%",
-      "changeClass": "down",
+      "price": "208,500",
+      "change": "+4.93%",
+      "changeClass": "up",
       "per": "N/A"
     },
     {
       "code": "263750",
       "name": "Pearl Abyss",
       "color": "#ec4899",
-      "price": "33,950",
-      "change": "-2.72%",
-      "changeClass": "down",
+      "price": "34,850",
+      "change": "+2.65%",
+      "changeClass": "up",
       "per": "N/A"
     }
   ],
@@ -939,30 +935,35 @@
     {
       "date": "20261210",
       "label": "12/10",
-      "price": 28650
+      "price": 28950
     },
     {
       "date": "20261211",
       "label": "12/11",
       "price": 27550
+    },
+    {
+      "date": "20261214",
+      "label": "12/14",
+      "price": 29900
     }
   ],
   "indices": [
     {
       "code": "KOSPI",
       "name": "KOSPI",
-      "price": "5064.32",
-      "change": "-286.77",
-      "changePercent": "-5.36",
-      "changeClass": "down"
+      "price": "5131.24",
+      "change": "66.92",
+      "changePercent": "1.32",
+      "changeClass": "up"
     },
     {
       "code": "KOSDAQ",
       "name": "KOSDAQ",
-      "price": "707.88",
-      "change": "-25.90",
-      "changePercent": "-3.53",
-      "changeClass": "down"
+      "price": "734.17",
+      "change": "26.29",
+      "changePercent": "3.71",
+      "changeClass": "up"
     }
   ]
 }
