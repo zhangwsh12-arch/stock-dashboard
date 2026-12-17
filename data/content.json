@@ -4,12 +4,12 @@
     "description": "韩国游戏股价看板 — 动态内容数据（新闻、对比图、分析文字模板）",
     "updatedAt": "2026-12-16",
     "note": "此文件由人工维护 + 自动抓取混合更新。自动抓取内容经中文翻译/关键词映射；韩语残留条目一律跳过；判重以原文 URL 为首要依据（译文措辞会随翻译引擎变化，不能作为唯一判重键）；Key 失效时英文标题作为 translationStatus=fallback 降级条目有限保留（每分类最多3条），以免资讯静默停更。",
-    "newsAutoUpdatedAt": "2026-12-16T09:02:16.361Z",
+    "newsAutoUpdatedAt": "2026-12-17T02:15:44.825Z",
     "newsAutoCount": {
-      "events": 17,
-      "industryNews": 0,
+      "events": 8,
+      "industryNews": 2,
       "skippedUntranslated": 1,
-      "skippedByUrl": 10,
+      "skippedByUrl": 18,
       "fallback": 0
     },
     "newsManualBackfillAt": "2026-08-11T03:32:04.008Z",
@@ -2465,6 +2465,94 @@
   },
   "events": [
     {
+      "company": "Krafton",
+      "color": "#f59e0b",
+      "title": "<strong>CS2、PUBG连续4年入选2027电竞世界杯，12个项目轮廓浮现</strong>",
+      "source": "글로벌이코노믹",
+      "date": "12.16",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxON1p0eDItWmRYbzQ2dUZveWZXR3Q4MUN0cTFRTmt4MnJEUUhYMXlJbVhqTDNFQkUzQ24tR2ZGTFpiV2dNejVuTDVSZmpuWE1iTHRPZFhubVJ2R3lfQTVPSDhsRHpPUFJmSWhzX2laLWxVb2ppQWZzOUJSS2xTSVY1WXZ2aEh4UHc?oc=5",
+      "rawTitle": "CS2·배틀그라운드, 2027 e스포츠 월드컵 4년 연속 입성…12개 종목 윤곽",
+      "publishedAt": "2026-12-16T21:04:24.000Z",
+      "fetchedAt": "2026-12-17T02:15:44.825Z"
+    },
+    {
+      "company": "Krafton",
+      "color": "#f59e0b",
+      "title": "<strong>Krafton《PUBG》手游“2026 吃鸡交战”决赛19日举行，12支校队角逐</strong>",
+      "source": "뉴스퀘스트",
+      "date": "12.17",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzU2o1MC11UDBsRzJSUkF2MDZRMmhwSzdmZGM3N0xYTHNBZ0xWcmpqQjVxekNGQmxzbEE4RjhrNG9iSWI2ZC1ESVc5TTBkM011YUFndU9JcTliTUpQTUlfa19fMVJTUFNrWGNjTHh6aw?oc=5",
+      "rawTitle": "크래프톤, 배그 모바일 ‘2026 치킨 교전’ 결선 19일 개최…12개 학교팀 경쟁",
+      "publishedAt": "2026-12-17T02:08:55.000Z",
+      "fetchedAt": "2026-12-17T02:15:44.824Z"
+    },
+    {
+      "company": "Krafton",
+      "color": "#f59e0b",
+      "title": "<strong>Krafton“PUBG United 2026”，从IVE到GZK的最后一鸡</strong>",
+      "source": "게임뷰",
+      "date": "12.17",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5QenJXVUh5ckJxUFA5WTRmZkJieDc0ZTNqTWtNYmYtRjZTZGEwTTdlYWN0RldYbHdxS01qR0tROFFiQldoUEtTbFZrdEpna1FXR0h0WGpubG9tZktIaHQ0OW5vcUZ3MXhoWWc?oc=5",
+      "rawTitle": "크래프톤 '펍지 유나이티드 2026', 아이브부터 지케이의 마지막 치킨까지",
+      "publishedAt": "2026-12-17T00:48:00.000Z",
+      "fetchedAt": "2026-12-17T02:15:44.824Z"
+    },
+    {
+      "company": "Krafton",
+      "color": "#f59e0b",
+      "title": "<strong>PUBG: BATTLEGROUNDS 每周处罚公告（12/07~12/13）</strong>",
+      "source": "PUBG: BATTLEGROUNDS",
+      "date": "12.15",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE53MXVJcW1ZRFdKY0w5c1Ffb1NSMzFvNUxPN25ldWZoYzN2VHdXSjJWYURlaDNvZHVRa1RtTDZDOVd5T3NC?oc=5",
+      "rawTitle": "PUBG: BATTLEGROUNDS 주간 제재 현황 안내 (12/07~12/13) - 뉴스 - PUBG: 배틀그라운드 - PUBG: BATTLEGROUNDS",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "fetchedAt": "2026-12-17T02:15:44.823Z"
+    },
+    {
+      "company": "Krafton",
+      "color": "#f59e0b",
+      "title": "<strong>Krafton《PUBG》手游校际对抗赛“2026 吃鸡交战”决赛举行</strong>",
+      "source": "전자신문",
+      "date": "12.17",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBna3ljS19kRXFsRkdSbWw4elIxRFVxeFVnOERQRmIxM0FfM2hFcHBPTEVNLXJFcTUyeEM2TU1mT0pJUENaM3p6U3RPZ3ZiUQ?oc=5",
+      "rawTitle": "크래프톤, 배틀그라운드 모바일 학교대항전 '2026 치킨 교전' 결선 개최",
+      "publishedAt": "2026-12-17T02:00:49.000Z",
+      "fetchedAt": "2026-12-17T02:15:44.823Z"
+    },
+    {
+      "company": "NC",
+      "color": "#3b82f6",
+      "title": "<strong>NCSoft《Aion2》圣诞更新，预告新远征与超越内容</strong>",
+      "source": "우먼타임스",
+      "date": "12.16",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1mNXZsNnRvRTE3UEVVU3hKOUtTVjl2RDNmcU91YnhrckE4eFdsZlAxU2pHcjJ1REdXSHJnaGd4VFQ4eGxESTh4cGlNdzBHdWVqYjg0b2UzTkxjWHNWMUd4MGVFS0tMYVBqQ04tOHc2RjjSAXRBVV95cUxNVGdrQTFORHR0S2hhOVBCZlV5aXRBM1lneTBOZ1I5Xy1WcXRuTEgyY2RSdzJxZWZQRkFtYUZHcUlpd2R2bEcxVHg5a19IaXJJRnpDUTZ3QnJOajJRSy1PZFhzTzZkODM1TUZPR2JWLWp3NEItdQ?oc=5",
+      "rawTitle": "엔씨, ‘아이온2’ 크리스마스 업데이트..신규 원정·초월 콘텐츠 예고도",
+      "publishedAt": "2026-12-16T08:55:41.000Z",
+      "fetchedAt": "2026-12-17T02:15:44.823Z"
+    },
+    {
+      "company": "NC",
+      "color": "#3b82f6",
+      "title": "<strong>NCSoft《Aion2》放出圣诞礼包</strong>",
+      "source": "공공뉴스",
+      "date": "12.16",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9YZnJvTTd3ZXJNV2Q4eEpTX0tEOFlfN2lxeHB6WGhaZkZlMFFRSVZZRnByU3JQZFZpZjBjOXBVWHgzOW1id18ydkhZQkNDWkt3SENhalF2WkF4WFFoZHc1YjJLemoybUJrN0Vv0gFuQVVfeXFMUHl4ekR6d2xqbUFIRU5LZ0ZiMlRKbDQyeXROenF3b0piS3l3bDE5OVU5WjJCcURlYmJrei14Z19yaHFkNjBMS3NNakFHNnlCVjRVQ2NJYzVTNVB2QUJ1MUlmeUczMmNRY0NTVWhSZnc?oc=5",
+      "rawTitle": "엔씨 아이온2, 크리스마스 선물 보따리 풀었다",
+      "publishedAt": "2026-12-16T08:15:46.000Z",
+      "fetchedAt": "2026-12-17T02:15:44.823Z"
+    },
+    {
+      "company": "NC",
+      "color": "#3b82f6",
+      "title": "<strong>NCSoft《Aion2》圣诞更新</strong>",
+      "source": "스트레이트뉴스",
+      "date": "12.16",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ucW9QUEI3Tzk2NGh2YTZNT2dkSEJwVHVfWGNpM3pRX1I2OU90cnI3aWZfLWoyTDZLeF9GNXhVRWlsQ3IyWlc0TWZlSjRnVHV6dnhEODZLYld6LVA4RnVVd3B0RHR4VHBiOG9hcHh4M2ZiZTDSAXdBVV95cUxONEdJWkR0bkhfLWRoek12OGd4blkweWhZa0ZZMDdRNVNlQVREbUEyanN2YUp0N0tJaVlWenhyRlUxQWhVVmNMdGRZMG1jcmNZdDZENFgxSmZfSVVKS0UyNldfOWRNUEV1ZTBIZEFGZHlHV0k5UEFJcw?oc=5",
+      "rawTitle": "엔씨, '아이온2' 크리스마스 업데이트",
+      "publishedAt": "2026-12-16T07:19:09.000Z",
+      "fetchedAt": "2026-12-17T02:15:44.823Z"
+    },
+    {
       "company": "Pearl Abyss",
       "color": "#a855f7",
       "title": "<strong>《黑色沙漠》觉醒Agent全球PC上线</strong>",
@@ -4575,97 +4663,31 @@
       "rawTitle": "[오늘의 게임 소식] 엔씨, ‘아이온2’ 1주년 기념 OST 앨범 발매 外",
       "publishedAt": "2026-11-23T07:36:28.000Z",
       "fetchedAt": "2026-11-24T11:54:09.512Z"
-    },
-    {
-      "company": "NC",
-      "color": "#3b82f6",
-      "title": "<strong>NCSoft《Aion 2》一周年纪念 OST 发售…共收录49首曲目</strong>",
-      "source": "지디넷코리아",
-      "date": "11.23",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50U2h2VG1uWHpYdWt6blpCc21oeFUxbDAteEJPcENzd3JIMVNwMWF6RzMxQzZwZHFZNS1DYzZCbl8xVEdXcjNPWkdZcS1Za011dWMwTXZB?oc=5",
-      "rawTitle": "엔씨 '아이온2', 1주년 기념 OST 발매…총 49곡 수록",
-      "publishedAt": "2026-11-23T04:57:01.000Z",
-      "fetchedAt": "2026-11-24T11:54:09.512Z"
-    },
-    {
-      "company": "Nexon",
-      "color": "#22c55e",
-      "title": "<strong>Nexon《MapleStory》-《Blue Archive》联动更新</strong>",
-      "source": "뉴스락",
-      "date": "11.19",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15LUZTdTN5UkRkNjZobTRnRXAzT3QzTWpWNXotU0hRR0JJWXVlaW10UVFWdDhnSE1PbjNhaUNNMmNlWGVNTUZQMHdOZGFYNGR0RG1SeHlJRVVJU242MWdhWWpxcVg2T256ZFp2bw?oc=5",
-      "rawTitle": "넥슨, 메이플스토리-블루 아카이브 컬래버 업데이트",
-      "publishedAt": "2026-11-19T08:32:02.000Z",
-      "fetchedAt": "2026-11-24T11:54:09.512Z"
-    },
-    {
-      "company": "Nexon",
-      "color": "#22c55e",
-      "title": "<strong>Nexon《MapleStory》与《Blue Archive》联动…21名学生登场</strong>",
-      "source": "이코리아",
-      "date": "11.19",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tWFBkR1VtX3NvbmFRYnlqQ3ROV2diN2N5enRTRkhBRXBkSTY3X3hnVHc1Tll3aWZIR2gxcm9ZSDRZNjB0azR5Mkwwb0FHRXhVSElnOXp0U1dVZXFOLU1OVUZBckUyX3JYd2NOcnRKSQ?oc=5",
-      "rawTitle": "넥슨 '메이플스토리', '블루 아카이브'와 컬래버...학생 21명 등장",
-      "publishedAt": "2026-11-19T08:01:32.000Z",
-      "fetchedAt": "2026-11-24T11:54:09.511Z"
-    },
-    {
-      "company": "Nexon",
-      "color": "#22c55e",
-      "title": "<strong>Nexon 在《MapleStory》中开启《Blue Archive》联动</strong>",
-      "source": "넥슨 뉴스룸",
-      "date": "11.18",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5odUZjc0Z0Nk9USzFIcm5YWDhEbmYzOWRTSzhZaENmR1M4U0xGbzNDU2MyMWprX1Y0TWYzTk0tUVBCb0FLNDJGMElGLTZON0pOR2NEaHVwS3BjemFQTE5j?oc=5",
-      "rawTitle": "넥슨, '메이플스토리'에 '블루 아카이브' 컬래버레이션 실시 - 넥슨 뉴스룸",
-      "publishedAt": "2026-11-18T18:59:54.000Z",
-      "fetchedAt": "2026-11-24T11:54:09.511Z"
-    },
-    {
-      "company": "Pearl Abyss",
-      "color": "#a855f7",
-      "title": "<strong>《Crimson Desert Enhanced’》在金摇杆大奖获“年度 PC 游戏”</strong>",
-      "source": "스포츠경향",
-      "date": "11.12",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE96YTRQdjZyd3RwVGd6TzdtWjFYWmVBeHZPU1NCYWFDc1djSFdkYnU2OWlUcGw3R25nbUE1UFkyTEhWMWtuWWFLN0xtVXRaUXk4dDdJalF5LUpWOXBSRVNFeDFR?oc=5",
-      "rawTitle": "‘Crimson Desert Enhanced’, wins ‘PC Game of the Year’ at the Golden Joystick Awards",
-      "publishedAt": "2026-11-12T08:00:00.000Z",
-      "fetchedAt": "2026-11-24T09:01:53.129Z"
-    },
-    {
-      "company": "Pearl Abyss",
-      "color": "#a855f7",
-      "title": "<strong>《Crimson Desert’》在游戏大奖斩获八项大奖…创历史最多获奖纪录</strong>",
-      "source": "스포츠경향",
-      "date": "11.18",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAxY1d1ZXhiQklwOVZIVC1ROG9RdnlKQURNWTVhdnliNVFjbTVIdVgxbEUyOEY0MWtRbFh6ZnUxSEcxNEhNS2x1NHliaUtVZjM5RXVjYjlGcm9Vc3FvLTJPYTNn?oc=5",
-      "rawTitle": "‘Crimson Desert’ wins eight awards at the Game Awards… sets a new record for the most wins in history",
-      "publishedAt": "2026-11-18T09:08:00.000Z",
-      "fetchedAt": "2026-11-24T09:01:53.129Z"
-    },
-    {
-      "company": "Pearl Abyss",
-      "color": "#a855f7",
-      "title": "<strong>Pearl Abyss《Crimson Desert》在 TIGA Awards 2026 获“最佳动作冒险游戏” - Pearl Abyss 官网</strong>",
-      "source": "펄어비스 공식 홈페이지",
-      "date": "11.24",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CcFN1c2NQcG5HOGlWc2dad2NNRTNSMERvRlp1UXA5R2Q3b1RXSDcwaUtBV1RfVUU2RFlpSjRZOGJYck91WTczTzk3NEkwa3E0TmJUUmgyS1NIOXhQZ0hYNGxDa3k?oc=5",
-      "rawTitle": "펄어비스 ‘붉은사막’, TIGA 어워드 2026서 ‘최고의 액션 어드벤처 게임’ 수상 - 펄어비스 공식 홈페이지",
-      "publishedAt": "2026-11-24T02:50:11.000Z",
-      "fetchedAt": "2026-11-24T09:01:53.129Z"
-    },
-    {
-      "company": "Krafton",
-      "color": "#f59e0b",
-      "title": "<strong>Krafton 与 TeamPul 在 PUBG 圣水推出 AI·XR 体验“PUBG 随心所欲”</strong>",
-      "source": "NSP통신",
-      "date": "11.24",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YLWFId3pOUW5mdDlINHFiTjNwSTFudXJHRm1BMFI1N0phU3c0bFNjSVotcFl3bkJ6NDdNX2pBVDZaZ0NmWnF3ZzJiWjdJTG00QndSb19udEhkckxnU2NCTw?oc=5",
-      "rawTitle": "크래프톤·팀펄, 펍지 성수에 AI·XR 체험 ‘배그도 취향껏’ 선보여",
-      "publishedAt": "2026-11-24T04:29:57.000Z",
-      "fetchedAt": "2026-11-24T09:01:53.129Z"
     }
   ],
   "industryNews": [
+    {
+      "company": "六大游戏公司",
+      "color": "#6b7280",
+      "title": "<strong>12月16日收盘行情｜KOSPI 5,039.69反弹，KOSDAQ 732.52下跌…明日关注要点</strong>",
+      "source": "티스토리",
+      "date": "12.16",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBKeU83WTl6WDlfNTVJREZzMUF3Tjd3ZUtQbG4yYXR0V0FLVm8yT3RNS19ZX3Itb29vdlFuQTFzRXB1M3NaQVdQTw?oc=5",
+      "rawTitle": "12월 16일 장 마감 시황 | 코스피 5,039.69 반등, 코스닥 732.52 하락…내일 볼 포인트",
+      "publishedAt": "2026-12-16T14:52:32.000Z",
+      "fetchedAt": "2026-12-17T02:15:44.825Z"
+    },
+    {
+      "company": "六大游戏公司",
+      "color": "#6b7280",
+      "title": "<strong>[AI精选] 游戏业界AI转型竞速，韩国内容振兴院推进使用费支持</strong>",
+      "source": "매일경제 마켓",
+      "date": "12.16",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5QM29ZZ054VmVZU3FhYWJJUkdFWnhUSGNqNi1aZS1jaUVWb0NWMnpib3Z1QmE2aEQxQW14WVR1Q2gyUUJVR2o5MWRKbVNVOXIybnc?oc=5",
+      "rawTitle": "[AI픽] 게임업계 AI 전환 속도전…콘진원 사용료 지원 추진 - 매일경제 마켓",
+      "publishedAt": "2026-12-16T12:16:19.000Z",
+      "fetchedAt": "2026-12-17T02:15:44.825Z"
+    },
     {
       "company": "六大游戏公司",
       "color": "#6b7280",
@@ -6588,22 +6610,6 @@
       "source": "histoire-pour-tous.fr",
       "date": "09.16",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVTc5ckk2aXVvWVBCWC1lSkcwREtUVlZENU85Vm9USkFONHJJTVo0M0dGUk5OUF9oQ2pFbDVWQWRtS29yeTNZY0RNc3dOMUw0a081ZVVYRnk3dDRhc0JwMUMwUTFSa2ZyWVhMYzM0NHNhZ2V1a2lPVXdxU05Bak5kc25pTm9rT2gzNVBvampEazRNRHpmU3pXM0IzQk1aZUhQdTVKTXd5bWhrVE1KdU9SUnNmY0ZUZExZZTJpeQ?oc=5"
-    },
-    {
-      "company": "六大游戏公司",
-      "color": "#6b7280",
-      "title": "<strong>“谷歌·苹果应赔偿应用内支付损失”…韩国游戏业界呼吁纠正歧视</strong>",
-      "source": "KPI뉴스",
-      "date": "09.17",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9aQUNCYWN2OVBlR1U4aFNMUUdrYVZGdWdPTlU0Snl3cnlxcHVaVUZBWTNLbUh4bzZPV3pmSUlWVTFiUHNaQ1MtQ055QVpmMUlPbXBSUGlxZ9IBU0FVX3lxTE5rV2lUYjA3RHJFZFdZVy1HdzJORWxmME5NZGVTZGhHWFRsZk40ejVfZWFUT09meW1iaDhIT0V4RmhVY3hVVk1qWDRoZ0tfdFF6YkZj?oc=5"
-    },
-    {
-      "company": "六大游戏公司",
-      "color": "#6b7280",
-      "title": "<strong>以“二次元”为招牌的K游戏…借日本为跳板瞄准海外市场</strong>",
-      "source": "한국경제",
-      "date": "09.17",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHNEVuTTRTei1zdlpxbjVxZEtLekZPTjVpNUxEX2dGaXNBeTM1dENaRFczNkgxVXpIUmpnbkVJRlc5dG5hb3N1Ry1PT1lhWlFjeXlOa2NyeVE3UQ?oc=5"
     }
   ]
 }
