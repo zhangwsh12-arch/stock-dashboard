@@ -49,7 +49,15 @@ const COMPANIES = {
   // 注意：不能用裸 "NC" 作为关键词——会误命中 "LG-NC"(棒球队)、"First Bancorp NC"(北卡罗来纳州)等无关内容
   'NC':           { code: '036570', color: '#3b82f6', keywords: ['NC소프트', 'NCSoft', '엔씨소프트', '엔씨(NC)', 'Aion', '아이온'] },
   'Krafton':      { code: '344760', color: '#f59e0b', keywords: ['Krafton', '크래프톤', 'PUBG', 'Battlegrounds', '배틀그라운드'] },
-  'Pearl Abyss':  { code: '263750', color: '#a855f7', keywords: ['Pearl Abyss', '펄어비스', 'Crimson Desert', 'Black Desert', '검은사막'] },
+  'Pearl Abyss':  {
+    code: '263750', color: '#a855f7',
+    keywords: ['Pearl Abyss', '펄어비스', 'Crimson Desert', 'Black Desert', '검은사막', 'DokeV', '도깨비'],
+    // 2026-12-17：《도깨비 / DokeV》实机视频公开引发当日 -14.71%，但一条相关新闻都没抓到。
+    // Google News 按相关度（非时间）排序，单个大 OR 查询里主力 IP 的历史高权重稿件会把
+    // "只用新作名表述"的突发新闻挤出返回列表。给重点新作单独发精确查询（词间空格=AND），
+    // 同时避开 Kakao Games《도깨비의세계》这类同名歧义词。
+    spotlightQueries: ['펄어비스 도깨비', 'Pearl Abyss DokeV'],
+  },
 };
 
 // ============================================================
@@ -134,6 +142,8 @@ const RELEVANCE_KEYWORDS = [
   'Shift Up', 'NIKKE', 'Stellar Blade', 'Nexon', '넥슨', 'Netmarble', '넷마블',
   'NCSoft', 'NC소프트', 'Aion', '아이온', 'Krafton', '크래프톤', 'PUBG', 'Battlegrounds',
   'Pearl Abyss', '펄어비스', 'Crimson Desert', 'Black Desert', '검은사막',
+  // 新作名也要通过行业综合查询的二次相关性校验，否则抓到了也会被 isRelevantToGaming 丢掉
+  'DokeV', '도깨비',
 ];
 function isRelevantToGaming(title, desc = '') {
   const text = (title + ' ' + desc).toLowerCase();
@@ -435,36 +445,51 @@ function parseRSSXML(xmlText) {
 
 /**
  * Google News RSS 抓取 —— 按公司关键词搜索
+ *
+ * 2026-12-17 修复：原先每家公司只发一条「全部关键词 OR」的大查询，且 Google News
+ * 按相关度（不是时间）排序。主力 IP 的历史高权重稿件占满返回列表，导致只用"新作名"
+ * 表述的突发新闻被挤出——Pearl Abyss《도깨비/DokeV》实机视频公开（12/16 晚~12/17）
+ * 这样直接砸出 -14.71% 的重磅消息，一条都没进 content.json，当日分析只能拿
+ * 《黑色沙漠》常规更新硬凑因果。
+ * 现支持 cfg.spotlightQueries：为需要重点盯防的新作/子品牌单独发精确查询，
+ * 每条查询独立配额，结果与主查询合并后走统一去重。
  */
-async function fetchGoogleNewsForCompany(companyName, keywords) {
+async function fetchGoogleNewsForCompany(companyName, cfg) {
+  const keywords = cfg.keywords;
   console.log(`  📰 [Google] ${companyName}: ${keywords.slice(0, 2).join(', ')}`);
   const entries = [];
+  const dateInfo = getCurrentDateKST();
 
-  const query = encodeURIComponent(keywords.join(' OR '));
-  const url = `https://news.google.com/rss/search?q=${query}&hl=ko-KR&gl=KR&ceid=KR:ko`;
-
-  try {
-    const resp = await fetchWithRetry(url);
-    const xml = await resp.text();
-    const items = parseRSSXML(xml);
-    const dateInfo = getCurrentDateKST();
-
+  async function collect(query, label) {
+    const url = `https://news.google.com/rss/search?q=${encodeURIComponent(query)}&hl=ko-KR&gl=KR&ceid=KR:ko`;
     let skippedStale = 0;
-    for (const item of items) {
-      if (!isFreshNews(item.pubDate)) { skippedStale++; continue; } // 过滤旧闻
-      entries.push({
-        rawTitle: item.title,
-        description: item.description,
-        source: item.source || 'Google News',
-        date: formatDate(item.pubDate) || dateInfo.mmdd,
-        publishedAt: Number.isFinite(Date.parse(item.pubDate)) ? new Date(item.pubDate).toISOString() : null,
-        url: item.link || '',
-      });
-      if (entries.length >= 8) break;
+    let added = 0;
+    try {
+      const resp = await fetchWithRetry(url);
+      const items = parseRSSXML(await resp.text());
+      for (const item of items) {
+        if (!isFreshNews(item.pubDate)) { skippedStale++; continue; } // 过滤旧闻
+        entries.push({
+          rawTitle: item.title,
+          description: item.description,
+          source: item.source || 'Google News',
+          date: formatDate(item.pubDate) || dateInfo.mmdd,
+          publishedAt: Number.isFinite(Date.parse(item.pubDate)) ? new Date(item.pubDate).toISOString() : null,
+          url: item.link || '',
+        });
+        added++;
+        if (added >= 8) break; // 每条查询独立配额，spotlight 不会被主查询挤掉
+      }
+      if (skippedStale > 0) console.log(`    ⏭️ [${label}] 过滤旧闻 ${skippedStale} 条（超过${NEWS_FRESHNESS_DAYS}天）`);
+    } catch (err) {
+      console.log(`    ⚠️ [${label}] 失败: ${err.message}`);
     }
-    if (skippedStale > 0) console.log(`    ⏭️ 过滤旧闻 ${skippedStale} 条（超过${NEWS_FRESHNESS_DAYS}天）`);
-  } catch (err) {
-    console.log(`    ⚠️ 失败: ${err.message}`);
+  }
+
+  await collect(keywords.join(' OR '), 'main');
+  for (const q of cfg.spotlightQueries || []) {
+    await new Promise(r => setTimeout(r, 800)); // 礼貌延迟，避免 429
+    await collect(q, q);
   }
 
   return entries;
@@ -559,7 +584,7 @@ async function main() {
   // ===== Step 1: 按公司抓取 Google News =====
   console.log('\n[1/3] Google News — 按公司抓取...');
   for (const [name, cfg] of Object.entries(COMPANIES)) {
-    const entries = await fetchGoogleNewsForCompany(name, cfg.keywords);
+    const entries = await fetchGoogleNewsForCompany(name, cfg);
     for (const e of entries) {
       // 根因记录（2026-09-09）：detectCompany() 只按标题/摘要里的关键词字面匹配，
       // 若韩语原文只提及子项目名（如"마블챌린저"人才计划）而未直接出现公司名，

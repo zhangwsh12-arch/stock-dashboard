@@ -4,12 +4,12 @@
     "description": "韩国游戏股价看板 — 动态内容数据（新闻、对比图、分析文字模板）",
     "updatedAt": "2026-12-17",
     "note": "此文件由人工维护 + 自动抓取混合更新。自动抓取内容经中文翻译/关键词映射；韩语残留条目一律跳过；判重以原文 URL 为首要依据（译文措辞会随翻译引擎变化，不能作为唯一判重键）；Key 失效时英文标题作为 translationStatus=fallback 降级条目有限保留（每分类最多3条），以免资讯静默停更。",
-    "newsAutoUpdatedAt": "2026-12-17T09:42:33.170Z",
+    "newsAutoUpdatedAt": "2026-12-17T09:49:48.497Z",
     "newsAutoCount": {
-      "events": 5,
+      "events": 11,
       "industryNews": 0,
       "skippedUntranslated": 0,
-      "skippedByUrl": 21,
+      "skippedByUrl": 26,
       "fallback": 0
     },
     "newsManualBackfillAt": "2026-08-11T03:32:04.008Z",
@@ -2482,6 +2482,127 @@
   },
   "events": [
     {
+      "company": "Pearl Abyss",
+      "color": "#a855f7",
+      "title": "<strong>时隔5年携新视频回归的 Pearl Abyss《DokeV》 - Eyes Magazine</strong>",
+      "source": "아이즈매거진 | eyesmag",
+      "date": "12.17",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QT3hPZ0xXVjBPX01neE5XTHB0cEhUTlRabVZSM1hzTlJlZTFNdlJtM3dPZUhzT3RHZnlVaC1TV1dFaFpfUVRWRHoxOG8zWjJzTGotMWdFY09tWl9faUZkM0o4bHByV1BVSk1kRTF5eUd4Zw?oc=5",
+      "rawTitle": "5년 만에 새 영상으로 돌아온 펄어비스의 도깨비 - 아이즈매거진",
+      "publishedAt": "2026-12-17T00:54:51.000Z",
+      "fetchedAt": "2026-12-17T09:49:48.496Z"
+    },
+    {
+      "company": "Pearl Abyss",
+      "color": "#a855f7",
+      "title": "<strong>Pearl Abyss -12%…《DokeV》令人失望</strong>",
+      "source": "파이낸셜뉴스",
+      "date": "12.17",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYeVZUaU5GeTBKTi1YRzlnVXdEQWVzSTM4VS1vZjR0Vm5QM3VSTzVELUFXZ3lERXJQUm13OGduaXBUazlHeDhzUk1FYXhHRWpzX3A0a1k3UWtCQQ?oc=5",
+      "rawTitle": "펄어비스 -12%...'도깨비' 실망감",
+      "publishedAt": "2026-12-17T00:58:37.000Z",
+      "fetchedAt": "2026-12-17T09:49:48.496Z"
+    },
+    {
+      "company": "Pearl Abyss",
+      "color": "#a855f7",
+      "title": "<strong>[异动股] Pearl Abyss 公开新作《DokeV》开发视频仍暴跌11%</strong>",
+      "source": "브릿지경제",
+      "date": "12.17",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ITWIzX0gxdjdHN0dSSms3TFpVUk41UHAtSWVRUUJZcWxwLVppS0I4QUFQZ3ZncXRtcmFNdW1jcWFJanEzVmhQQ0lCbEFEeVZvSFhYZXF0T2VKQQ?oc=5",
+      "rawTitle": "[특징주] 펄어비스, 차기작 ‘도깨비’ 개발 영상 공개에도 11% 급락",
+      "publishedAt": "2026-12-17T00:14:00.000Z",
+      "fetchedAt": "2026-12-17T09:49:48.496Z"
+    },
+    {
+      "company": "Pearl Abyss",
+      "color": "#a855f7",
+      "title": "<strong>Pearl Abyss《DokeV》新视频公开，预告2028年上线</strong>",
+      "source": "게임메카",
+      "date": "12.16",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBOSnV6TXBDRTZ6dnlOa3JIc3lfbG1NN2pfRm8wOS1UZzFWME8xY2FkZ096d1pSYlFGdlFnR0k2N1NLYUhrd3dyMl8yZjJLZFQ3Z0JGeXUzRmHSAVtBVV95cUxQZVhCeldCLVlnR05ubTQ5LW80ZnFndi1GZ2RJZFNjRW5ORUlJU0xFMHpjaGh0eDRCOXpzSENsczA2N1F2bERuSnVNSTZ4U3ViV3BueGdzZzZWd0tF?oc=5",
+      "rawTitle": "펄어비스 '도깨비' 신규 영상 공개, 2028년 출시 예고",
+      "publishedAt": "2026-12-16T19:04:54.000Z",
+      "fetchedAt": "2026-12-17T09:49:48.496Z"
+    },
+    {
+      "company": "Pearl Abyss",
+      "color": "#a855f7",
+      "title": "<strong>Pearl Abyss 公开《DokeV》开发进展…\"目标2028年上线\"</strong>",
+      "source": "스포츠경향",
+      "date": "12.17",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SSVBnVk5PT1laUmVVcGp2ZVBSSHRaQl90TjFsSFJ0emtOTlV1eDdSWnptLVVSMlRiZ2hRMnJXeHkyYzByVUxURFpiWXM2Q0tCSzk3X25yTV9MLWlLYkHSAWNBVV95cUxPUHlDN3VMblhjTnJybE1WbFNvYmszaUswMjZZZXRTZVBFMEk1dllCSkh3TFEwODEwTE8wU2liOWpXSU1CS3BYalJZdGlOeEJFOXZsYkpxUHo0dTR5c3VFRGlVRUk?oc=5",
+      "rawTitle": "펄어비스, ‘도깨비’ 개발 현황 공개…“2028년 출시 목표”",
+      "publishedAt": "2026-12-17T01:35:00.000Z",
+      "fetchedAt": "2026-12-17T09:49:48.496Z"
+    },
+    {
+      "company": "Pearl Abyss",
+      "color": "#a855f7",
+      "title": "<strong>Pearl Abyss 时隔5年公开《DokeV》开发进展…预告2028年上线 - 每日经济 Market</strong>",
+      "source": "매일경제 마켓",
+      "date": "12.16",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9SNXhKZmI3S00wdU1zUE5IWFVYUXMzWlVfZjRKdFRhcFVmVlRDMG1OaEU1dFBzQWg0R3drbFhTY19xVVd5U1hRSGdiWVRMRVpkZXc?oc=5",
+      "rawTitle": "펄어비스, '도깨비' 개발 현황 5년만에 공개…2028년 출시 예고 - 매일경제 마켓",
+      "publishedAt": "2026-12-16T22:46:15.000Z",
+      "fetchedAt": "2026-12-17T09:49:48.496Z"
+    },
+    {
+      "company": "Pearl Abyss",
+      "color": "#a855f7",
+      "title": "<strong>Pearl Abyss 新作《DokeV》实机演示视频公开…目标2028年上线</strong>",
+      "source": "뉴스핌",
+      "date": "12.16",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2Z3Mzek1kdXU3VkZNU19jVXBENG5tRi1OVTgweEFKb25IY0R1ZWdidWdHQ0xYOFdVV2x2WVQxSE9wQ3Iwdld3NmthVHU3QXhwclA3RjdueW9FamI4?oc=5",
+      "rawTitle": "펄어비스, 신작 '도깨비' 게임플레이 영상 공개…2028년 출시 목표",
+      "publishedAt": "2026-12-16T23:24:00.000Z",
+      "fetchedAt": "2026-12-17T09:49:48.496Z"
+    },
+    {
+      "company": "Pearl Abyss",
+      "color": "#a855f7",
+      "title": "<strong>Pearl Abyss 新作《DokeV》12月16日公开新实机演示视频 - Pearl Abyss 官网</strong>",
+      "source": "펄어비스 공식 홈페이지",
+      "date": "12.09",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zczRHb2tuYTVKT08td1pFRmU2dUJyUmFsTnZlcDlzcjN1YVJCWkI1V2k2VWVucDVKbkZJOER0UmdJMTdqcFVqYkU4ZGI1a2xwQ0psdFRfcXZmZ1FZSTI0emNQQ1VDMXA2dlFz?oc=5",
+      "rawTitle": "펄어비스, 신작 ‘도깨비’ 12월 16일 신규 게임플레이 영상 공개 - 펄어비스 공식 홈페이지",
+      "publishedAt": "2026-12-09T23:22:43.000Z",
+      "fetchedAt": "2026-12-17T09:49:48.496Z"
+    },
+    {
+      "company": "Pearl Abyss",
+      "color": "#a855f7",
+      "title": "<strong>[游戏业界消息] Pearl Abyss《DokeV》公开\"2026实机演示\"视频 等</strong>",
+      "source": "브릿지경제",
+      "date": "12.17",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEVTJWZUFpc3BoYWZGek5OXzhBQldMOEN6eVNQQzY4YnRSN05aS0ZSUV92OWl0dkNTSFFRNF9wVlhLUDI1d0c1SC00MnJ6cWVxZ0N4bzVCbWg4QQ?oc=5",
+      "rawTitle": "[게임업계 소식] 펄어비스 ‘도깨비’, ‘2026 게임플레이’ 영상 공개 外",
+      "publishedAt": "2026-12-17T00:46:00.000Z",
+      "fetchedAt": "2026-12-17T09:49:48.496Z"
+    },
+    {
+      "company": "Krafton",
+      "color": "#f59e0b",
+      "title": "<strong>Krafton《PUBG Mobile》19日举办校际对抗赛\"吃鸡交战\"决赛</strong>",
+      "source": "지디넷코리아",
+      "date": "12.17",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GWl9ra2pHU01RT2RfQ0dkb19kemVQVEJwNkJkbWpid2RsQXNleUNQandkd2lxR2RZZVRxMktiR29RVjBha3gyY2hpR19ncVZBWjh2QzR3?oc=5",
+      "rawTitle": "크래프톤 '배틀그라운드모바일', 19일 학교대항전 치킨 교전 결선 개최",
+      "publishedAt": "2026-12-17T06:01:01.000Z",
+      "fetchedAt": "2026-12-17T09:49:48.495Z"
+    },
+    {
+      "company": "NC",
+      "color": "#3b82f6",
+      "title": "<strong>新闻 - NCSoft Aion 2 圣诞季更新上线</strong>",
+      "source": "NC",
+      "date": "12.15",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQWdOdUJVZ3VyaEZkbkw4ZEtDekpnQkVnbkZkMXJERHJMNXBJLVM5U0c4ZnhrYmQwNDU5QnZNak9kRUw1Sk03NUhnTEdHdGN3MFlRa0Jnam03YlJfc1BidmIwbmg0MkFmRVZsODNhWkRkbnZQV0VkcXZCZ210UVZPNVNhY3ktZDFRR09DY3lqSWwySEhpbXR3ZUxvSGZTUV9samRodzV5b3NuVVk?oc=5",
+      "rawTitle": "뉴스 - 엔씨 아이온2, 크리스마스 시즌 업데이트 진행",
+      "publishedAt": "2026-12-15T13:39:22.000Z",
+      "fetchedAt": "2026-12-17T09:49:48.495Z"
+    },
+    {
       "company": "Krafton",
       "color": "#f59e0b",
       "title": "<strong>Krafton将于19日举办《PUBG Mobile》校际对抗赛决赛</strong>",
@@ -4559,127 +4680,6 @@
       "rawTitle": "엔씨, 첫 '리니지 통합 축제' 개최…이용자 1만6천734명 아덴성 집결",
       "publishedAt": "2026-11-26T01:35:00.000Z",
       "fetchedAt": "2026-11-26T09:01:52.108Z"
-    },
-    {
-      "company": "NC",
-      "color": "#3b82f6",
-      "title": "<strong>“增长战略奏效”NCSoft第三季度累计营收突破2万亿…提出2027年“营收3万亿”目标</strong>",
-      "source": "신아일보",
-      "date": "11.26",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1uTmE0T1dCNzZVOUZkWGlFQ0xWVzYwLXh0WlRIeXFkMDA0YnFZVWRmQ0w2QVdIY21UUFdpd25fM1g2d1oySGxVVUk1Mk5tWjBNb1JGdExtQll3OVFreE4tU3dYRExNRm1SdFBLWEI0dFc?oc=5",
-      "rawTitle": "'성장 전략 적중' 엔씨, 3분기 누적 매출 2조 돌파…2027년 '매출 3조' 목표 제시",
-      "publishedAt": "2026-11-26T07:51:23.000Z",
-      "fetchedAt": "2026-11-26T09:01:52.108Z"
-    },
-    {
-      "company": "Pearl Abyss",
-      "color": "#a855f7",
-      "title": "<strong>Pearl Abyss《黑色沙漠》支援印尼灾后学校重建</strong>",
-      "source": "펄어비스 공식 홈페이지",
-      "date": "11.25",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5TejJVTlJ6WWlMaUdhREtDMGVrMmJ0RTVSQllvN2JvSGNDelNxUVZobHpfRnJLMHN5Z0dCcDNab2VYMmZsR3dsMldwaUtBdUo1dVV4eTJaZDdqRTIwZVM1ZWhONUI?oc=5",
-      "rawTitle": "펄어비스 검은사막, 인도네시아 재난 피해 학교 복구 지원 - 펄어비스 공식 홈페이지",
-      "publishedAt": "2026-11-25T02:05:20.000Z",
-      "fetchedAt": "2026-11-25T09:01:46.510Z"
-    },
-    {
-      "company": "Krafton",
-      "color": "#f59e0b",
-      "title": "<strong>Krafton公开自研语言模型“Raon-1 Mini”，可商用</strong>",
-      "source": "IT조선",
-      "date": "11.25",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yT3pBWks4Zm1Id3pzajhPRmRRME1LQ3NINGlPWEZIX3VKOXJDaGZIUmI5V0cxYjdtbUd5dkt3eFhwa3JuZXczZXMxd3NweVRzQWF6YktJZWg4elR3bkhvclI5el9TNEVQeFA1bVBRbXjSAXRBVV95cUxORDFuZU44d19vWUxjNE5FLVBpRWw5MEt0STlobnVqR0JyeWFMQ2lWUk8zeklOOHpDTVZXb3p4ZGw2WDlNeGJFQm5XTUlwMFo2T1dlM255X0RvbFBhT2NkWkc4aHRLejVqTm9JMkhUNXQwaWRvQw?oc=5",
-      "rawTitle": "크래프톤, 독자 언어모델 ‘라온-1 미니’ 공개… 상업 활용 가능",
-      "publishedAt": "2026-11-25T05:20:54.000Z",
-      "fetchedAt": "2026-11-25T09:01:46.510Z"
-    },
-    {
-      "company": "Krafton",
-      "color": "#f59e0b",
-      "title": "<strong>性能升、成本降，Krafton公开自研AI模型“Raon-1 Mini”正式版</strong>",
-      "source": "매일일보",
-      "date": "11.25",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA1YlJFSGdXZTNkWG1ieG43OVNjdWNyMENTT3hYYU9JaWtwS1AwS0NJSF8xNDZ3N1hxcTBQOUtaUWtPWEFrVlBRSzY1TDdOSTh2WHRQNzNFZzRKSlNkZFJPc1J6UXc?oc=5",
-      "rawTitle": "성능↑·비용↓…크래프톤, 독자 AI 모델 '라온-1 미니' 정식 버전 공개",
-      "publishedAt": "2026-11-25T06:37:18.000Z",
-      "fetchedAt": "2026-11-25T09:01:46.510Z"
-    },
-    {
-      "company": "Krafton",
-      "color": "#f59e0b",
-      "title": "<strong>Krafton为PUBG注入音乐，首位合作者为IVE</strong>",
-      "source": "뉴스핌",
-      "date": "11.25",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1mZ2dhd25hMUlEUUdZa09IR0tiQm1EQVdxWGxuRV9sdUJsSXdDcDVuVE9JQkNkSDFQeGxXd0RodGxaU2l1cWc3V2MyMGZ0UGQ5S3JEeDdSbGQ1NG1C?oc=5",
-      "rawTitle": "크래프톤, 배틀그라운드에 음악 입힌다…첫 주자는 아이브",
-      "publishedAt": "2026-11-25T00:52:00.000Z",
-      "fetchedAt": "2026-11-25T09:01:46.510Z"
-    },
-    {
-      "company": "Krafton",
-      "color": "#f59e0b",
-      "title": "<strong>PUBG公开赛季制音乐项目“THE SQUAD”</strong>",
-      "source": "중앙일보",
-      "date": "11.25",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5RVRmdHpuemdJSmNWQ2o0QWpvb054NzRmRG5RRW0wZEJQcXlvN0lZX09rLTFMTmNlYW1LamFWdFRqLVVkUUFLdldtZ3NMY3VFanFBWUVn?oc=5",
-      "rawTitle": "배틀그라운드, 시즌형 음악 프로젝트 ‘더 스쿼드’ 공개",
-      "publishedAt": "2026-11-25T08:00:00.000Z",
-      "fetchedAt": "2026-11-25T09:01:46.510Z"
-    },
-    {
-      "company": "Krafton",
-      "color": "#f59e0b",
-      "title": "<strong>Krafton携手女团IVE推进PUBG音乐项目</strong>",
-      "source": "문화일보",
-      "date": "11.25",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBSdXNfRHZHWXFrY2k3bW54cHoxb3NXWHNSeW9lQU1WOVIzcWJSNEI2c3BBSjJOV09XblkwN21uWXVoVloxbzQ0X0k0am4zbTNY?oc=5",
-      "rawTitle": "[클릭 e게임]크래프톤, 걸그룹 아이브와 ‘배틀그라운드’ 음악 프로젝트 진행",
-      "publishedAt": "2026-11-25T07:54:37.000Z",
-      "fetchedAt": "2026-11-25T09:01:46.510Z"
-    },
-    {
-      "company": "Krafton",
-      "color": "#f59e0b",
-      "title": "<strong>Krafton发布自研LLM“Raon-1 Mini”，推理强度可选6档</strong>",
-      "source": "지디넷코리아",
-      "date": "11.25",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xendXeUwzbUVXM2ZGeGNGRUZhbTRzQnF4YVlhQWdxY1I5MUtJb25ZU1luY3NDVlFDU1ZEampRaUJ1SEQ0bEFUQTNBbGcyTHE0bUdib3pn?oc=5",
-      "rawTitle": "크래프톤, 자체 개발 LLM ‘라온-1 미니’ 출시…추론 강도 6단계 선택",
-      "publishedAt": "2026-11-25T06:50:02.000Z",
-      "fetchedAt": "2026-11-25T09:01:46.509Z"
-    },
-    {
-      "company": "NC",
-      "color": "#3b82f6",
-      "title": "<strong>NC加强玩家互动，“变化即爆款”书写新历史</strong>",
-      "source": "글로벌E",
-      "date": "11.25",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03eExTa1JTdjAyZ2VFcnNkM01lNzFSZDE4NWJmVlpLRkNIQmt1d1ZEd1g3UEJodXgyQmI2eVVIMkl0Q3hVV0J2Mm9uc3lRSHgyeExwbXBqRGRCclJrT1dCYXFESmM4RE81NlRr?oc=5",
-      "rawTitle": "게이머 스킨십 늘리는 엔씨, \"변화가 곧 흥행\" 새로운 역사 쓴다",
-      "publishedAt": "2026-11-25T06:54:59.000Z",
-      "fetchedAt": "2026-11-25T09:01:46.509Z"
-    },
-    {
-      "company": "NC",
-      "color": "#3b82f6",
-      "title": "<strong>NC《Lineage2M》7周年更新“The breakthrough: Destroyer”</strong>",
-      "source": "오늘경제",
-      "date": "11.25",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBYTV85ZEZ2UnJ0amw2TWc4aEg3X0NkSFJZOEJTWTF4dXU2Z3pUcE5vS1lmeWZWQ09odTkxc2FiVGpJMksyNGNDRzNLS0tIMEFSOUk5YjNhNlpKUS10b2ZLbXJHaElNdTB1eWpJWUZ1SWlmVHM?oc=5",
-      "rawTitle": "엔씨 리니지2M, 7주년 ‘The breakthrough: 디스트로이어’ 업데이트",
-      "publishedAt": "2026-11-25T05:48:02.000Z",
-      "fetchedAt": "2026-11-25T09:01:46.509Z"
-    },
-    {
-      "company": "NC",
-      "color": "#3b82f6",
-      "title": "<strong>NCSoft开放新作Astrae Oratio AGF 2026专题页面</strong>",
-      "source": "알파경제",
-      "date": "11.25",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1lUXNzMzNIRUlHd2k1RHpXRk1vMERfcDMxeF9ncElfaVZPVVpzNHZFNE1EaEdXTjBrS3kxam15UVNSbGZ3S2ZLblJIOHp1QTNzRWotUzZPVGpYM3NUZGhkc1ktM1FKUUkzMmZJSTV3?oc=5",
-      "rawTitle": "엔씨소프트, 신작 '아스트라에 오라티오' AGF 2026 특설 페이지 오픈",
-      "publishedAt": "2026-11-25T04:37:58.000Z",
-      "fetchedAt": "2026-11-25T09:01:46.509Z"
     }
   ],
   "industryNews": [

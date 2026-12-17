@@ -42,6 +42,10 @@ export const BRAND_ALIASES = [
   [/赤红沙漠|红色沙漠|绯红沙漠/g, 'Crimson Desert(红色沙漠)'],
   [/永恒之塔/g, 'Aion(永恒之塔)'],
   [/碧蓝档案|蓝色档案/g, 'Blue Archive(碧蓝档案)'],
+  // Pearl Abyss 新作《DokeV》：韩媒一律写 도깨비，机翻常直译成"鬼怪"。
+  // 带负向先行断言排除 Kakao Games 的《도깨비의세계》(鬼怪世界)，那是另一款游戏。
+  [/도깨비(?!의\s?세계)/g, 'DokeV'],
+  [/《鬼怪》/g, '《DokeV》'],
   // 机翻常把 게임업계(游戏行业) 误译为"博彩业/赌博业"，需纠正
   [/博彩业|赌博业|赌博行业/g, '游戏行业'],
 ];
@@ -58,6 +62,7 @@ export const TERM_GLOSSARY_LINES = [
   'NIKKE（胜利女神：妮姬）',
   'Stellar Blade（剑星）',
   'Crimson Desert（红色沙漠）',
+  'DokeV（도깨비，Pearl Abyss 新作；韩文标题里的 도깨비 一律写 DokeV，不要译成"鬼怪"，也不要与 Kakao Games《도깨비의세계》混淆）',
   'Aion（永恒之塔）',
   'PUBG（绝地求生）',
   'NCSoft / Netmarble / Krafton / Pearl Abyss / Nexon Games',
