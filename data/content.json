@@ -4,12 +4,12 @@
     "description": "韩国游戏股价看板 — 动态内容数据（新闻、对比图、分析文字模板）",
     "updatedAt": "2026-12-17",
     "note": "此文件由人工维护 + 自动抓取混合更新。自动抓取内容经中文翻译/关键词映射；韩语残留条目一律跳过；判重以原文 URL 为首要依据（译文措辞会随翻译引擎变化，不能作为唯一判重键）；Key 失效时英文标题作为 translationStatus=fallback 降级条目有限保留（每分类最多3条），以免资讯静默停更。",
-    "newsAutoUpdatedAt": "2026-12-17T09:02:11.559Z",
+    "newsAutoUpdatedAt": "2026-12-17T09:42:33.170Z",
     "newsAutoCount": {
-      "events": 3,
-      "industryNews": 1,
+      "events": 5,
+      "industryNews": 0,
       "skippedUntranslated": 0,
-      "skippedByUrl": 15,
+      "skippedByUrl": 21,
       "fallback": 0
     },
     "newsManualBackfillAt": "2026-08-11T03:32:04.008Z",
@@ -2484,6 +2484,61 @@
     {
       "company": "Krafton",
       "color": "#f59e0b",
+      "title": "<strong>Krafton将于19日举办《PUBG Mobile》校际对抗赛决赛</strong>",
+      "source": "뉴스핌",
+      "date": "12.17",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1Y3VOSnF2LUNxRWkzR1cxU0FaaW1zbUtwc0VZejhkblQtWUNCNFFsaEQ2cHVsamxTX2tSTE9tckRlcW5XVGpnM09GTEZ0U2l6aExhOE5DcWlXTzBV?oc=5",
+      "rawTitle": "크래프톤, 배틀그라운드 모바일 학교대항전 결선 19일 개최",
+      "publishedAt": "2026-12-17T03:49:00.000Z",
+      "fetchedAt": "2026-12-17T09:42:33.169Z"
+    },
+    {
+      "company": "Krafton",
+      "color": "#f59e0b",
+      "title": "<strong>Krafton“吃鸡交战”将教室的胜负欲带到圣水洞——ER经济评论</strong>",
+      "source": "ER 이코노믹리뷰",
+      "date": "12.17",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuWnFiRk15VDc1MDZQcm84aXFnbVpEbkRMQzd0SWhrcXBQSE1IZHFrZHF1WlNYMS1XeHkwZEhkeWN4QlZPWS1jbFRGbDFVV3pYXzN0UkdqZTRlMzVJOHJTNVRHYWVDeVZuVHo1Qg?oc=5",
+      "rawTitle": "크래프톤 치킨 교전, 교실의 승부욕을 성수동으로 불러낸다 - ER 이코노믹리뷰",
+      "publishedAt": "2026-12-17T05:08:50.000Z",
+      "fetchedAt": "2026-12-17T09:42:33.169Z"
+    },
+    {
+      "company": "NC",
+      "color": "#3b82f6",
+      "title": "<strong>NCSoft与员工共同捐赠1867件物品，践行社区公益</strong>",
+      "source": "뉴스투데이",
+      "date": "12.17",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ucTNrWXpLZUc4VUVzVU5MSDNOTWViY3lRZ2h2eUNZZmlnYVp0cXRIaGVHM2pjejVPMHh6c1JLOTNIVzlTVVBTTTBvRVY4bHFmTmlsUHZkbXgyTUo5ZXc?oc=5",
+      "rawTitle": "엔씨, 임직원과 함께 물품 1867점 기부…지역사회 나눔 실천",
+      "publishedAt": "2026-12-17T00:59:00.000Z",
+      "fetchedAt": "2026-12-17T09:42:33.167Z"
+    },
+    {
+      "company": "NC",
+      "color": "#3b82f6",
+      "title": "<strong>奖励平台Mangjijak……NCSoft推进收购意大利Scrambly 70%股权</strong>",
+      "source": "청년일보",
+      "date": "12.17",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VdE5CalBBT3AtSUVsVlNGUWpXOFhUWkFoeDJoejVubUFNN2hXcEZ2eEJyV3c0cTczVVROYnFjOHFDRXZhRVN4dTJYVHg2LVdfc3ZLcDQwbVl0ZXMtQmhMaG5NS2FKUTQ?oc=5",
+      "rawTitle": "리워드 플랫폼 '만지작'…엔씨, 이탈리아 '스크램블리' 지분 70% 인수 추진",
+      "publishedAt": "2026-12-17T08:11:14.000Z",
+      "fetchedAt": "2026-12-17T09:42:33.167Z"
+    },
+    {
+      "company": "NC",
+      "color": "#3b82f6",
+      "title": "<strong>NCSoft以1683亿韩元收购欧洲奖励平台Scrambly，扩大休闲业务</strong>",
+      "source": "뉴스핌",
+      "date": "12.17",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1aUXlUWXNKdnBDdUlSQVc2Mm5xVURSMGJNbm5fSFhEUnpQd2YxdFlhbFcxRDR1d3dqc1JJUW9pVEhRNF9uaHNIc0dXX2dKV2NPUFRxYUZnQm5NMjVX?oc=5",
+      "rawTitle": "엔씨, 유럽 리워드 플랫폼 '스크램블리' 1683억원에 인수…캐주얼 사업 확대",
+      "publishedAt": "2026-12-17T07:31:00.000Z",
+      "fetchedAt": "2026-12-17T09:42:33.167Z"
+    },
+    {
+      "company": "Krafton",
+      "color": "#f59e0b",
       "title": "<strong>从尼泊尔洪灾到委内瑞拉地震…Krafton“配捐”跨越国界</strong>",
       "source": "뉴시스",
       "date": "12.17",
@@ -4625,61 +4680,6 @@
       "rawTitle": "엔씨소프트, 신작 '아스트라에 오라티오' AGF 2026 특설 페이지 오픈",
       "publishedAt": "2026-11-25T04:37:58.000Z",
       "fetchedAt": "2026-11-25T09:01:46.509Z"
-    },
-    {
-      "company": "NC",
-      "color": "#3b82f6",
-      "title": "<strong>NC为《Aion2》一周年发行OST专辑《Beyond the Frontier’》</strong>",
-      "source": "NC",
-      "date": "11.22",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNXy1qbVlES0VtN24yNWs4ck1HU3JNenpGMjBhaVRfUDRPQVlKWDNMaEYtdzdUYlhoRm5rR1RoaWg4d1pyd2plb0xWU1lhZElvcXZaZ0p1bjNSVFhmakJPWGxrUk9LbXZMVGQyQUJ4MzY1UU5ORHFCX2VSMk9mMml3TDd1WFhrNlNQNl9QTHlERGtyZFNnbVJyWmdB?oc=5",
-      "rawTitle": "뉴스 - 엔씨, 아이온2 1주년 기념 OST 앨범 ‘Beyond the Frontier’ 발매",
-      "publishedAt": "2026-11-22T07:05:55.000Z",
-      "fetchedAt": "2026-11-25T09:01:46.509Z"
-    },
-    {
-      "company": "NC",
-      "color": "#3b82f6",
-      "title": "<strong>NC举办Lineage庆典，“Lineage世界观迁至亚丁城”</strong>",
-      "source": "청년일보",
-      "date": "11.25",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85aVd3TnVOa1Q0NC1KazNPWGNFNzNQMHFna09oSmdnU0dkUkRfbk1Gbmt6eUc0d2xJYkkwaVl4NUNQOG1CekYwSDExOWJXSXlHVDlVSE5mSjlJZW1JaWZGV1JycHRUeEFxMHc?oc=5",
-      "rawTitle": "[포토] \"아덴성으로 옮겨온 리니지 세계관\"…엔씨, '리니지 페스티벌' 개최",
-      "publishedAt": "2026-11-25T06:27:27.000Z",
-      "fetchedAt": "2026-11-25T09:01:46.509Z"
-    },
-    {
-      "company": "NC",
-      "color": "#3b82f6",
-      "title": "<strong>NC《Aion2》基纳现金交易“已使用亦回收”</strong>",
-      "source": "게임뷰",
-      "date": "11.25",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9UbXVSOXBKU2VJQmJ6aGZnYlpVU3h0Ykp0ZGhwaGxUUXd5Y0dBUVNWbnZmTEtZV2NFSTlFSTBqTFZjMnE4cXBvMk5uWVhld2JIMzVLWlQ0YWd6VjhRdDNZUjdDR2pBSW9BUHc?oc=5",
-      "rawTitle": "엔씨 ‘아이온2’, 현금 거래로 얻은 키나 \"이미 써도 회수\"",
-      "publishedAt": "2026-11-25T02:02:15.000Z",
-      "fetchedAt": "2026-11-25T09:01:46.509Z"
-    },
-    {
-      "company": "NC",
-      "color": "#3b82f6",
-      "title": "<strong>NC以首届Lineage IP整合庆典唤醒“亚丁”</strong>",
-      "source": "톱데일리",
-      "date": "11.25",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ESllZeUJmcDVxc0RZRnByYnVINHREbXpEcHhWQlBxckhqWk54U2dqckxuVFp5S1dmRjNOQjVBSUxHUUNER05oaWVaa05lM0U?oc=5",
-      "rawTitle": "엔씨, 첫 리니지 IP 통합 축제로 '아덴' 깨웠다",
-      "publishedAt": "2026-11-25T07:06:00.000Z",
-      "fetchedAt": "2026-11-25T09:01:46.509Z"
-    },
-    {
-      "company": "Nexon",
-      "color": "#22c55e",
-      "title": "<strong>Nexon在《冒险岛》中开启Blue Archive联动</strong>",
-      "source": "브레이크뉴스",
-      "date": "11.19",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE55S3Y0MDJCZTBBQUFuZUp1bWVKRExCdmxMYVB1Z1Vndk8zSXNkVm45SnZaXzEtY25zVlNLMkVPbTFudlNCMjhmdA?oc=5",
-      "rawTitle": "넥슨, '메이플스토리'에 '블루 아카이브' 컬래버레이션 실시",
-      "publishedAt": "2026-11-19T08:15:00.000Z",
-      "fetchedAt": "2026-11-25T09:01:46.508Z"
     }
   ],
   "industryNews": [
