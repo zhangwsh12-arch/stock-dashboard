@@ -2,14 +2,14 @@
   "meta": {
     "version": "3.1",
     "description": "韩国游戏股价看板 — 动态内容数据（新闻、对比图、分析文字模板）",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "note": "此文件由人工维护 + 自动抓取混合更新。自动抓取内容经中文翻译/关键词映射；韩语残留条目一律跳过；判重以原文 URL 为首要依据（译文措辞会随翻译引擎变化，不能作为唯一判重键）；Key 失效时英文标题作为 translationStatus=fallback 降级条目有限保留（每分类最多3条），以免资讯静默停更。",
-    "newsAutoUpdatedAt": "2026-12-17T09:49:48.497Z",
+    "newsAutoUpdatedAt": "2026-12-18T09:02:16.364Z",
     "newsAutoCount": {
-      "events": 11,
-      "industryNews": 0,
+      "events": 19,
+      "industryNews": 2,
       "skippedUntranslated": 0,
-      "skippedByUrl": 26,
+      "skippedByUrl": 21,
       "fallback": 0
     },
     "newsManualBackfillAt": "2026-08-11T03:32:04.008Z",
@@ -112,7 +112,8 @@
       "20261214": "本月 Shift Up 无公司专属新闻披露，股价上行缺乏个股催化剂支撑，更多体现为板块与大盘的结构性轮动：KOSPI 月内下跌 <strong>-2.90%</strong>，而 KOSDAQ 小幅上涨 <strong>+0.33%</strong>，资金向成长板块倾斜，为游戏股提供相对温和的估值环境。同期行业层面仅有协会颁奖、创始人接班与下任会长人选等治理类议题，未涉及具体产品与业绩，对股价的直接驱动有限，故本月上涨更宜理解为指数层面的被动受益，而非基本面变化。",
       "20261215": "本月 Shift Up 无专属新闻事件，股价上行更多来自板块与大盘的结构性支撑：KOSDAQ 月内 <strong>+1.20%</strong>，与 KOSPI 的 <strong>-5.20%</strong> 形成明显分化，资金对成长型游戏标的的偏好有所修复。同时，12月10日游戏协会向赵承来、金成会议员颁发功劳牌，强化了产业政策面的正面预期；12月14日苹果发布会展示韩国游戏品质，亦对本土游戏板块情绪构成边际提振。",
       "20261216": "本月 Shift Up 无专属新闻披露，股价上涨更多来自板块与大盘的结构性支撑。KOSPI 月内下跌 <strong>-4.64%</strong>，而 KOSDAQ 基本持平（<strong>+0.10%</strong>），资金在指数分化中偏向成长型板块，游戏股所在的 KOSDAQ 相对抗跌。同时，游戏协会向赵承来、金成会议员颁发功劳牌，以及苹果发布会展示韩国游戏品质等动向，强化了市场对韩国游戏产业政策与产品力的正面预期，间接为 Shift Up 提供了情绪面支撑。",
-      "20261217": "本月Shift Up无专属新闻披露，股价上行更多受行业与大盘环境驱动。12月8日韩国游戏产业协会与监管合理化委员会讨论业界监管改善，为游戏板块情绪提供支撑；12月16日KOSPI反弹至<strong>5,039.69</strong>，大盘企稳亦带动风险偏好回暖。此外，12月16日行业AI转型竞速、韩国内容振兴院推进使用费支持的消息，强化了内容产业政策扶持预期。在缺乏公司层面催化剂的情况下，本月走势主要由上述行业监管与政策预期推动。"
+      "20261217": "本月Shift Up无专属新闻披露，股价上行更多受行业与大盘环境驱动。12月8日韩国游戏产业协会与监管合理化委员会讨论业界监管改善，为游戏板块情绪提供支撑；12月16日KOSPI反弹至<strong>5,039.69</strong>，大盘企稳亦带动风险偏好回暖。此外，12月16日行业AI转型竞速、韩国内容振兴院推进使用费支持的消息，强化了内容产业政策扶持预期。在缺乏公司层面催化剂的情况下，本月走势主要由上述行业监管与政策预期推动。",
+      "20261218": "本月Shift Up无专属新闻披露，股价上行更多受板块与大盘环境驱动。12月8日韩国游戏产业协会与监管合理化委员会就游戏业界监管改善展开讨论，政府与业界齐声呼吁松绑，政策预期对游戏板块情绪形成支撑；12月17日KOSPI在机构买入推动下收涨<strong>2.26%</strong>，风险偏好回暖亦带动个股跟涨。月内KOSDAQ整体走强<strong>+2.07%</strong>，与KOSPI的<strong>-2.54%</strong>形成分化，成长型游戏股相对受益。"
     },
     "company": {
       "225570": {
@@ -210,7 +211,8 @@
         "20261214": "本月Nexon Games上涨主要受《Blue Archive》内容更新驱动：12月8日至9日，游戏上线主线剧情第2部“奥德赛”及两种新角色，并引入全新海洋学院，心与琴音携手登场，直接强化了核心IP的内容供给与用户活跃预期。与此同时，12月7日本部长金用河坦言Dinamis One导致《Blue Archive》日程与开发受阻，构成短期扰动，但市场显然更定价新内容落地带来的催化，压过了开发进度承压的负面解读。",
         "20261215": "本月Nexon Games的上涨主要围绕《Blue Archive》的剧情更新与开发争议澄清展开。12月8日至9日，游戏新增“Odyssey篇”主线第2部“奥德赛”及<strong>2种</strong>新角色，为产品线注入内容催化；与此同时，本部长金用河于12月7日、12日两度就Dynamis One导致《Blue Archive》开发与服务受阻、第2部延期经过作出说明，主动回应市场对研发节奏的疑虑，缓解了不确定性。内容更新与争议澄清形成正向组合，构成月内股价的主要驱动。",
         "20261216": "本月Nexon Games的上涨主要围绕Blue Archive的内容更新与海外扩张展开。12月8日主线剧情第2部“奥德赛篇”更新并新增学院，为游戏注入新内容催化；12月9日Blue Archive在中国开启Beta测试，打开新的市场空间，构成核心预期驱动。同时，金用河本部长于12月7日、12日两度就Dynamis One导致Blue Archive服务与日程受阻、第2部延期经过作出说明，回应了市场对开发进度的疑虑，有助于稳定预期。",
-        "20261217": "本月Nexon Games上涨主要受《Blue Archive》内容与海外扩张驱动。12月8日主线剧情第2部“奥德赛篇”更新并新增学院，强化了核心内容供给；12月9日该作在中国开启Beta测试，打开新的用户增量空间。同时，金用河本部长于12月7日、12日两度就Dynamis One导致服务与日程受阻作出说明，披露第2部延期经过，有助于厘清市场对开发节奏的疑虑。"
+        "20261217": "本月Nexon Games上涨主要受《Blue Archive》内容与海外扩张驱动。12月8日主线剧情第2部“奥德赛篇”更新并新增学院，强化了核心内容供给；12月9日该作在中国开启Beta测试，打开新的用户增量空间。同时，金用河本部长于12月7日、12日两度就Dynamis One导致服务与日程受阻作出说明，披露第2部延期经过，有助于厘清市场对开发节奏的疑虑。",
+        "20261218": "本月Nexon Games股价上行，主因围绕《Blue Archive》的产品进展与叙事修复。12月8日主线剧情第2部“奥德赛篇”更新并新增学院，为存量内容注入新章节；12月9日该作在中国开启Beta测试，打开新的用户增量预期。同时，本部长金用河于12月7日、12日两度回应Dynamis One相关说法并披露第2部延期经过，缓解了市场对开发日程的疑虑。内容更新、海外测试与预期澄清三者叠加，构成月内主要驱动。"
       },
       "251270": {
         "20260722": "Netmarble本月承压主因系<strong>7月6日以₩3,000亿收购Wemade 19.5%股权</strong>落地，市场对整合风险与ROI周期持谨慎态度，当日股价即承压。随后<strong>7月8日游戏股集体触底</strong>，Netmarble单日下跌<strong>-4.5%</strong>，跌幅居前，主因仍是Wemade收购整合担忧叠加高Beta属性在KOSPI单日-3.2%中的放大效应。尽管7月7日大盘反弹时游戏股全线收红，Netmarble仅微涨<strong>+0.6%</strong>，显示该收购事件持续压制估值修复动能，成为月内拖累股价的核心负面催化剂。",
@@ -307,7 +309,8 @@
         "20261214": "<strong>Netmarble</strong>本月整体上行，相关动向：[游戏业界消息] Nexon、Netmarble、NCSoft；【热门游戏】Nexon《Blue Archive》新增剧情与角色…Netmarble《Blade & Soul Revolution》开设新服务器…Netmarble连续4次获得家庭友好认证。",
         "20261215": "Netmarble本月上涨主要受产品端与认证端双重催化：12月13日《Blade & Soul Revolution》开设新服务器，直接提振存量产品流水预期；同日公司连续<strong>4次</strong>获得家庭友好认证，强化其内容合规与品牌形象，在KOSPI月内下跌<strong>-5.20%</strong>的背景下形成相对抗跌的独立逻辑。12月4日业界消息将Nexon、Netmarble、NCSoft并列提及，亦带来板块关注度回流。",
         "20261216": "<strong>Netmarble</strong>本月整体上行，相关动向：[游戏业界消息] Nexon、Netmarble、NCSoft；【热门游戏】Nexon《Blue Archive》新增剧情与角色…Netmarble《Blade & Soul Revolution》开设新服务器…Netmarble连续4次获得家庭友好认证。",
-        "20261217": "<strong>Netmarble</strong>本月整体上行，相关动向：[游戏业界消息] Nexon、Netmarble、NCSoft；【热门游戏】Nexon《Blue Archive》新增剧情与角色…Netmarble《Blade & Soul Revolution》开设新服务器…Netmarble连续4次获得家庭友好认证。"
+        "20261217": "<strong>Netmarble</strong>本月整体上行，相关动向：[游戏业界消息] Nexon、Netmarble、NCSoft；【热门游戏】Nexon《Blue Archive》新增剧情与角色…Netmarble《Blade & Soul Revolution》开设新服务器…Netmarble连续4次获得家庭友好认证。",
+        "20261218": "<strong>Netmarble</strong>本月整体上行，相关动向：[游戏业界消息] Nexon、Netmarble、NCSoft；【热门游戏】Nexon《Blue Archive》新增剧情与角色…Netmarble《Blade & Soul Revolution》开设新服务器…Netmarble连续4次获得家庭友好认证。"
       },
       "259960": {
         "20260722": "本月Krafton持续走弱，核心矛盾在于市场风险偏好切换与自身催化剂真空共振。7/3大盘史诗级V型反转日，资金100%涌入半导体硬件，Krafton逆势大跌<strong>-3.68%</strong>成为最差权重股，显示其被明确轮出主线；叠加PUBG印度回归谈判无进展、Ascend Zero催化真空，Q1超预期财报利好已充分定价，短期缺乏新驱动。7/7大盘反弹时仅微涨<strong>+0.9%</strong>，7/8大盘再跌即重挫<strong>-3.8%</strong>，高Beta属性在下跌中放大跌幅，弱势格局贯穿全月。",
@@ -404,7 +407,8 @@
         "20261214": "本月Krafton股价上行，核心驱动来自PUBG电竞生态的密集催化：<strong>12.11</strong>总奖金<strong>60亿韩元</strong>的PUBG最强战在伊斯坦布尔开幕，<strong>12.14</strong>“PGC 2026”与“PUBG UNITED”相继收官，Twisted Minds夺冠、GZK获第三、手游部门Dplus KIA登顶，赛事热度与社区话题度同步放大；同期公司发布2027 PUBG电竞“新竞争、新故事”规划，强化了长线运营预期。需注意，<strong>12.14</strong>曝出旗下游戏审核遇冷、或被编入5人以下新制作组的消息，构成对后续产品节奏的潜在扰动，但月内尚未压过电竞赛事带来的正面情绪。",
         "20261215": "本月Krafton承压，主因是市场对其业绩转折点的预期尚未兑现。尽管公司披露PUBG十周年与7款新作构成2027年业绩增长转折点，但新作仍处规划阶段，缺乏短期催化；PUBG United 2026虽在伊斯坦布尔开幕、总奖金达<strong>450万美元</strong>，电竞投入属长期布局，难以对冲当月KOSPI <strong>-5.20%</strong>的弱势情绪，股价最终收跌<strong>3,000韩元</strong>。",
         "20261216": "本月Krafton的下跌更多受大盘拖累，KOSPI月内<strong>-4.64%</strong>的调整压制了游戏板块整体情绪。公司层面，PUBG UNITED 2026在伊斯坦布尔三天动员<strong>3万</strong>观众、创历史最多到场纪录，最高同时观看人数突破<strong>200万</strong>，赛事热度与IP运营能力得到验证，但这类线下赛事利好对短期业绩预期拉动有限，难以对冲大盘系统性回调，股价因此承压。",
-        "20261217": "本月Krafton的公开事件集中于PUBG生态的赛事与公益运营：CS2、PUBG连续<strong>4年</strong>入选2027电竞世界杯，强化了IP的长期赛事价值；《PUBG》手游校际对抗赛决赛于19日举行，<strong>12支</strong>校队角逐，冠军获<strong>500万韩元</strong>奖学金，并配合“PUBG United 2026”等线下活动维持用户热度；同时公司开展跨国“配捐”公益。上述均为品牌与用户运营层面的常规动作，缺乏能直接改善业绩预期的强催化剂，在KOSPI月内走弱背景下，股价缺乏向上驱动。"
+        "20261217": "本月Krafton的公开事件集中于PUBG生态的赛事与公益运营：CS2、PUBG连续<strong>4年</strong>入选2027电竞世界杯，强化了IP的长期赛事价值；《PUBG》手游校际对抗赛决赛于19日举行，<strong>12支</strong>校队角逐，冠军获<strong>500万韩元</strong>奖学金，并配合“PUBG United 2026”等线下活动维持用户热度；同时公司开展跨国“配捐”公益。上述均为品牌与用户运营层面的常规动作，缺乏能直接改善业绩预期的强催化剂，在KOSPI月内走弱背景下，股价缺乏向上驱动。",
+        "20261218": "本月Krafton的专属新闻集中于《inZOI》新DLC“向着星辰”上线，新增演员、偶像职业并免费提供，同时本体给出<strong>20%</strong>折扣，属内容更新与促销组合，短期对股价的催化有限；《Palworld Mobile》开发近况公开亦属进度披露，尚未形成明确业绩预期。在KOSPI月内走弱背景下，缺乏强驱动事件，股价承压。"
       },
       "263750": {
         "20260722": "本月Pearl Abyss股价承压，主因《Crimson Desert》DLC利好消化完毕，<strong>7/8</strong>在无新催化剂下随大盘重挫<strong>-6.0%</strong>，高Beta属性放大系统性抛压。尽管同日宣布特别分红、年配当率提升至<strong>2.5%</strong>，且<strong>7/18</strong>获Develop:Star技术创新奖、<strong>7/20</strong>新增云存档功能，但防御性利好未能抵消KOSPI深度调整与外资流出压力，股价整体维持弱势。",
@@ -501,7 +505,8 @@
         "20261214": "本月Pearl Abyss股价走强，核心驱动来自《Crimson Desert》在评奖季的连续曝光。月初该作先后于<strong>12.04</strong>、<strong>12.05</strong>获PlayStation Partner Awards 2026日本亚洲区大奖，随后<strong>12.12</strong>再获TGA 2026“最佳社区支持”奖。多项奖项密集落地强化了市场对作品品质与发行节奏的信心，在KOSPI月内走弱背景下形成独立催化，推动资金提前布局。",
         "20261215": "本月Pearl Abyss股价走强，核心驱动来自《Crimson Desert》在业内奖项上的连续认可：12月4日至5日该作增强版获PlayStation Partner Awards 2026日本亚洲区大奖，12月12日又拿下TGA 2026“最佳社区支持”奖，强化了市场对其品质与社区运营能力的预期；叠加12月9日《黑色沙漠》更新“阿塔尼斯的光辉之碗”，为存量产品注入内容催化，共同支撑股价表现。",
         "20261216": "本月Pearl Abyss股价上行，核心驱动来自《Crimson Desert》在海外奖项上的连续认可：12月4日至5日接连获得PlayStation Partner Awards 2026日本亚洲区大奖与大奖，12月12日又摘得TGA 2026“最佳社区支持”奖，密集的奖项背书强化了市场对其新作品质与社区运营能力的预期。同时，《黑色沙漠》于12月9日更新阿塔尼斯的光辉之碗、12月16日觉醒Agent全球PC上线，为存量产品线提供内容催化，共同支撑股价表现。",
-        "20261217": "《Crimson Desert》本月接连获得PlayStation Partner Awards 2026日本亚洲区大奖与TGA 2026“最佳社区支持”奖，奖项认可强化了市场对作品品质与社区运营的预期；同时《黑色沙漠》更新阿塔尼斯的光辉之碗、觉醒Agent全球PC上线，维持了存量产品的内容供给。但奖项与更新更多是口碑层面的确认，在KOSPI月内走弱背景下，尚不足以形成新的业绩催化，股价整体承压。"
+        "20261217": "《Crimson Desert》本月接连获得PlayStation Partner Awards 2026日本亚洲区大奖与TGA 2026“最佳社区支持”奖，奖项认可强化了市场对作品品质与社区运营的预期；同时《黑色沙漠》更新阿塔尼斯的光辉之碗、觉醒Agent全球PC上线，维持了存量产品的内容供给。但奖项与更新更多是口碑层面的确认，在KOSPI月内走弱背景下，尚不足以形成新的业绩催化，股价整体承压。",
+        "20261218": "12月16日Pearl Abyss时隔5年公开《DokeV》\"2026实机\"视频，市场关注度迅速升温；但17日媒体确认该作发售时间指向<strong>2028年</strong>，新作公开后进入调整阶段，股价当日出现两位数暴跌。核心逻辑在于：实机视频虽验证了项目推进，但发售窗口仍远，短期缺乏业绩兑现路径，前期预期在利好落地后集中释放，形成\"利好出尽\"式回调。"
       },
       "036570": {
         "20260722": "本月NCsoft走势的核心矛盾在于资金轮动方向反复切换。7月2日大盘熔断、半导体股集体崩塌之际，资金从硬件大规模轮动至软件/内容板块，NCsoft作为唯一收红的游戏股逆势大涨<strong>+3.72%</strong>，成为极端市场中的避风港，叠加6月超跌后的技术性反弹及Aion 2全球发布临近的估值支撑，形成强劲买盘。然而次日大盘史诗级V型反转，资金偏好迅速切回半导体等硬件主线，游戏板块再度被抛弃，NCsoft随板块跑输大盘。整体看，本月NCsoft涨跌完全由市场极端波动下的资金轮动方向主导，自身缺乏独立催化剂，呈现典型的被动跟随特征。",
@@ -598,7 +603,8 @@
         "20261214": "本月NCSoft的上涨由新品管线与经典IP更新共同驱动。12月5日至7日，公司以10款新作拓展MMORPG之外用户的多元化战略被集中报道，强化了市场对其产品结构转型的预期；12月11日《Cinder City》新战斗预告公开并定档明年3月全球CBT，为中期管线提供明确时间锚点，同日关于《Aion》手游打通中国市场的讨论亦提振海外预期。叠加12月1日《天堂M》更新维持存量IP热度，多重催化共同支撑股价。",
         "20261215": "本月NCSoft的专属事件集中于旗下职业棒球俱乐部NC Dinos的人事调整：<strong>12月15日</strong>，俱乐部时隔<strong>5年</strong>更换代表理事，由母公司技术部门总负责人李在俊副社长获任，官方强调其“具备对球队运营的理解”，并明确其职责是“支持球员与前线发挥专业性”。在KOSPI月内走弱（<strong>-5.20%</strong>）的背景下，这一人事安排被解读为母公司以技术背景高管强化俱乐部专业化运营的信号，构成股价的正面催化。",
         "20261216": "本月NCSoft的专属利好集中于《Aion》系列的年终运营动作：12月16日《Aion 2》上线圣诞季更新，新增住宅染色与战斗信息追踪功能；同日《Aion》推出按账号创建年份差异化发放奖励的年终活动并举办“Daeva同门会”。这些更新属于常规的季节性内容与用户留存维护，缺乏新作上线或业绩层面的实质催化，难以对冲KOSPI月内<strong>-4.64%</strong>的大盘压力，股价因此承压下行。",
-        "20261217": "本月NCSoft的下跌缺乏正面催化，主因在于《Aion2》圣诞更新虽于<strong>12月16日</strong>落地，但内容以住宅染色、战斗信息追踪、圣诞礼包等常规运营活动为主，并预告新远征与超越内容，属于存量维护而非增量利好，难以扭转市场对业绩的预期。同期《Aion》按账号创建年份差异化发放成长奖励，亦为留存型运营，对营收拉动有限。在KOSPI月内下跌<strong>-2.48%</strong>的背景下，缺乏新作或商业化突破的运营型消息未能形成支撑。"
+        "20261217": "本月NCSoft的下跌缺乏正面催化，主因在于《Aion2》圣诞更新虽于<strong>12月16日</strong>落地，但内容以住宅染色、战斗信息追踪、圣诞礼包等常规运营活动为主，并预告新远征与超越内容，属于存量维护而非增量利好，难以扭转市场对业绩的预期。同期《Aion》按账号创建年份差异化发放成长奖励，亦为留存型运营，对营收拉动有限。在KOSPI月内下跌<strong>-2.48%</strong>的背景下，缺乏新作或商业化突破的运营型消息未能形成支撑。",
+        "20261218": "本月NCSoft下跌，主因是市场对其战略转向的消化：<strong>12.17</strong>宣布斥资<strong>1683亿韩元</strong>收购移动休闲平台Scrambly，被解读为偏离核心MMORPG主业、资本配置效率存疑；<strong>12.18</strong>时隔3年转为金泽辰创始人单独代表体制，虽意在加快决策速度，但治理集中化引发不确定性。Aion 2圣诞季更新与《天堂》热度延续构成基本面支撑，却未能对冲收购与人事变动带来的情绪压力。"
       }
     },
     "dailyMacro": {
@@ -642,7 +648,8 @@
       "20261214": "12月14日韩国股市收盘，KOSPI上涨<strong>+1.32%</strong>、KOSDAQ上涨<strong>+3.71%</strong>。两指数在前一交易日下跌后回升，属于收盘层面的反弹。",
       "20261215": "12月15日韩国股市收盘，KOSPI下跌<strong>-2.36%</strong>、KOSDAQ上涨<strong>+0.86%</strong>。",
       "20261216": "12月16日韩国股市收盘，KOSPI上涨<strong>+0.59%</strong>、KOSDAQ下跌<strong>-1.08%</strong>。",
-      "20261217": "12月17日韩国股市收盘，KOSPI上涨<strong>+2.26%</strong>、KOSDAQ上涨<strong>+1.49%</strong>。"
+      "20261217": "12月17日韩国股市收盘，KOSPI上涨<strong>+2.26%</strong>、KOSDAQ上涨<strong>+1.49%</strong>。",
+      "20261218": "12月18日韩国股市收盘，KOSPI下跌<strong>-0.06%</strong>、KOSDAQ上涨<strong>+0.47%</strong>。"
     },
     "daily": {
       "225570": {
@@ -871,7 +878,8 @@
         "20261214": "12月14日赛后报道确认，PUBG UNITED总决赛收官，Dplus Kia夺得手游项目PMGC冠军，GK Esports获得PC项目PGC第三名。赛事消息提供近期电竞运营背景，但不足以单独解释当日上涨；股价与KOSPI（<strong>+1.32%</strong>）同向回升，表现强于指数。",
         "20261215": "12月15日报道：Krafton股价下跌3,000韩元后收盘。该消息提供公司层面背景。股价与KOSPI（<strong>-2.36%</strong>）同向回调；跌幅小于KOSPI，表现相对抗跌。",
         "20261216": "12月16日报道：Krafton“PUBG UNITED”创票房新纪录…伊斯坦布尔观众3万人。该消息提供公司层面背景。股价当日下跌<strong>-2.19%</strong>，同期KOSPI为<strong>+0.59%</strong>；表现低于KOSPI。",
-        "20261217": "12月17日报道：从尼泊尔洪灾到委内瑞拉地震…Krafton“配捐”跨越国界。该消息提供公司层面背景。股价当日下跌<strong>-1.24%</strong>，同期KOSPI为<strong>+2.26%</strong>；表现低于KOSPI。"
+        "20261217": "12月17日报道：从尼泊尔洪灾到委内瑞拉地震…Krafton“配捐”跨越国界。该消息提供公司层面背景。股价当日下跌<strong>-1.24%</strong>，同期KOSPI为<strong>+2.26%</strong>；表现低于KOSPI。",
+        "20261218": "12月18日报道：Krafton《inZOI》新下载内容“向着星辰”上线。产品上线是公司层面的增量消息，实际收入贡献仍待观察。股价与KOSPI（<strong>-0.06%</strong>）同向回调；表现低于KOSPI。"
       },
       "263750": {
         "20260701": "受KOSDAQ成立30周年纪念日逆势收涨约<strong>1%</strong>带动，游戏股在AI板块获利了结、外资流出的大盘调整中获避险资金青睐，逆势走强。",
@@ -961,7 +969,8 @@
         "20261214": "12月11日，公司官方宣布《Crimson Desert》获得TGA 2026“最佳社区支持”奖，为产品口碑及后续运营预期提供正面背景，股价与KOSDAQ（<strong>+3.71%</strong>）同向回升，涨幅低于指数，相对表现偏弱。",
         "20261215": "12月12日报道：Pearl Abyss’《Crimson Desert’》获TGA 2026“最佳社区支持”奖。该消息提供公司层面背景。股价当日下跌<strong>-2.30%</strong>，同期KOSDAQ为<strong>+0.86%</strong>；表现低于KOSDAQ。",
         "20261216": "12月16日报道：《黑色沙漠》觉醒Agent全球PC上线。产品上线是公司层面的增量消息，实际收入贡献仍待观察。股价与KOSDAQ（<strong>-1.08%</strong>）同向回调；表现低于KOSDAQ。",
-        "20261217": "受《DokeV》实机视频公开后的预期落差影响。影片未能消除开发与发行不确定性，且2028年下半年的发行目标意味着短期收入兑现仍远，叠加市场对2027年新作及业绩空档的担忧，前期新作预期行情出现回吐。"
+        "20261217": "受《DokeV》实机视频公开后的预期落差影响。影片未能消除开发与发行不确定性，且2028年下半年的发行目标意味着短期收入兑现仍远，叠加市场对2027年新作及业绩空档的担忧，前期新作预期行情出现回吐。",
+        "20261218": "《DokeV》海外报道确认<strong>2028年</strong>发售，叠加前一日公开的<strong>2026实机</strong>视频，新作信息延续发酵，推动股价在KOSDAQ小幅走强背景下跑赢所属指数。"
       },
       "su": {
         "20260701": "受KOSDAQ成立30周年纪念日逆势收涨约<strong>1%</strong>带动，游戏股在AI板块获利了结、外资流出的大盘调整中获资金避风，逆势走强。",
@@ -1077,7 +1086,8 @@
         "20261214": "12月11日，公司在TGA公开旗下UNBOUND开发的三款新作：《Project Sanguis》《LUFONA: 리올의 녹턴》及《Codename: Rain》，其中《LUFONA》计划于2027年推出。新作公布扩充了PC／主机产品管线，可能提振市场对后续增长的预期；当日股价与KOSPI（<strong>+1.32%</strong>）同向回升，涨幅明显高于指数。",
         "20261215": "当日无经核实的公司专属消息。股价与KOSPI（<strong>-2.36%</strong>）同向回调；跌幅小于KOSPI，表现相对抗跌。",
         "20261216": "当日无经核实的公司专属消息。股价当日下跌<strong>-3.55%</strong>，同期KOSPI为<strong>+0.59%</strong>；表现低于KOSPI。",
-        "20261217": "当日无经核实的公司专属消息。股价当日下跌<strong>-1.05%</strong>，同期KOSPI为<strong>+2.26%</strong>；表现低于KOSPI。"
+        "20261217": "当日无经核实的公司专属消息。股价当日下跌<strong>-1.05%</strong>，同期KOSPI为<strong>+2.26%</strong>；表现低于KOSPI。",
+        "20261218": "当日无经核实的公司专属消息。股价与KOSPI（<strong>-0.06%</strong>）同向回调；表现低于KOSPI。"
       },
       "036570": {
         "20260702": "受7/2“黑色星期四”KOSPI暴跌<strong>-7.89%</strong>、半导体股集体熔断引发的资金从硬件向软件/内容板块轮动提振，叠加6月累计下跌超20%后的技术性反弹及Aion 2全球发布临近的估值支撑，成为资金避风港，逆势收红。",
@@ -1347,7 +1357,8 @@
       "12/14",
       "12/15",
       "12/16",
-      "12/17"
+      "12/17",
+      "12/18"
     ],
     "datasets": [
       {
@@ -1527,7 +1538,8 @@
           11.36,
           10.24,
           6.33,
-          5.21
+          5.21,
+          3.72
         ],
         "borderColor": "#ff6b9d",
         "backgroundColor": "transparent",
@@ -1715,7 +1727,8 @@
           5.9,
           4.39,
           -0.41,
-          -0.55
+          -0.55,
+          -1.23
         ],
         "borderColor": "#22c55e",
         "backgroundColor": "transparent",
@@ -1903,7 +1916,8 @@
           6.16,
           3.57,
           -0.97,
-          -1.13
+          -1.13,
+          -0.81
         ],
         "borderColor": "#ef4444",
         "backgroundColor": "transparent",
@@ -2091,7 +2105,8 @@
           3.55,
           2.42,
           -4.36,
-          -4.79
+          -4.79,
+          -4.15
         ],
         "borderColor": "#3b82f6",
         "backgroundColor": "transparent",
@@ -2279,7 +2294,8 @@
           -0.48,
           -1.91,
           -4.06,
-          -5.25
+          -5.25,
+          -6.78
         ],
         "borderColor": "#f59e0b",
         "backgroundColor": "transparent",
@@ -2467,7 +2483,8 @@
           13.52,
           10.91,
           8.47,
-          -7.49
+          -7.49,
+          -5.21
         ],
         "borderColor": "#a855f7",
         "backgroundColor": "transparent",
@@ -2481,6 +2498,215 @@
     ]
   },
   "events": [
+    {
+      "company": "Pearl Abyss",
+      "color": "#a855f7",
+      "title": "<strong>[海外 campaign] 时隔5年回归的Pearl Abyss《DokeV》……2028年发售</strong>",
+      "source": "캠페인 인사이트",
+      "date": "12.17",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBfN0NPLWlrakgzMjhBNGk5aVB4SVN1X0EtbXdjQTVxTGV0b3ZFb3pvbFl3bkpSVnVxemNyUkdaMHV0T3VoQkp0M1hCeER5cl9hRFBNcjFadlZTQ1cxRUVWZXI5VERITUtaVkpxTWNvRjJHODNB?oc=5",
+      "rawTitle": "[해외 캠페인] 5년 만에 돌아온 펄어비스 ‘도깨비’···2028년 출시 - 캠페인 인사이트",
+      "publishedAt": "2026-12-17T23:20:39.000Z",
+      "fetchedAt": "2026-12-18T09:02:16.362Z"
+    },
+    {
+      "company": "Pearl Abyss",
+      "color": "#a855f7",
+      "title": "<strong>[今日游戏·内容消息] Pearl Abyss公开《DokeV》2026实机视频 等</strong>",
+      "source": "Naver Blog",
+      "date": "12.17",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObHVNZldoYnpUMzZkSkdjbzRqNlppdTVRQzR2cXVYNmZrX19lckpJZFE1MTlpNXhqODg1NTVadDlnek0yTThDUUw2aW1temtkbk9SbGVIYTUtVTgzQ0NhdVc4TUIxUUo2Nm5CbVZsek15X0s0RGNoek9xZ1E3SHk3UFBXR1JZV2tOaExQSFFXcw?oc=5",
+      "rawTitle": "[오늘의 게임·콘텐츠 소식] 펄어비스, '도깨비' 2026 게임플레이 영상 공개 外 : 네이버 블로그 - Naver Blog",
+      "publishedAt": "2026-12-17T08:33:15.000Z",
+      "fetchedAt": "2026-12-18T09:02:16.362Z"
+    },
+    {
+      "company": "Pearl Abyss",
+      "color": "#a855f7",
+      "title": "<strong>Pearl Abyss《DokeV》公开“2026实机”视频 - Pearl Abyss官网</strong>",
+      "source": "펄어비스 공식 홈페이지",
+      "date": "12.16",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBSNkp0NzlmM3lxRGNkQTNRZUlIT2FaX053VXl6b2MtdzNNTlk4d3drVC1mWVRnU1pNOTEweFdFZWRtQ3VJbHFSUXp3dzRCYXAxRFgxVENQeUlfQmV2cTA1eUxzdE0?oc=5",
+      "rawTitle": "펄어비스 도깨비, ‘2026 게임플레이’ 영상 공개 - 펄어비스 공식 홈페이지",
+      "publishedAt": "2026-12-16T23:20:24.000Z",
+      "fetchedAt": "2026-12-18T09:02:16.362Z"
+    },
+    {
+      "company": "Pearl Abyss",
+      "color": "#a855f7",
+      "title": "<strong>[特色股] Pearl Abyss时隔5年公开新作《DokeV》……股价两位数暴跌</strong>",
+      "source": "에너지경제신문",
+      "date": "12.17",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1Wjc0YkNMUUluQWh0dEtsZ01hYnVIU0p6VzBQd2lsLXY0aEVHTThCeUNqazB1YURkUHI2UmVXQUNkaDRKX2lfUkRIWGdlM1hwQ0lQeEd2azg4TEk?oc=5",
+      "rawTitle": "[특징주] 펄어비스, 5년 만에 신작 ‘도깨비’ 공개…주가는 두 자릿수 급락",
+      "publishedAt": "2026-12-17T00:32:53.000Z",
+      "fetchedAt": "2026-12-18T09:02:16.362Z"
+    },
+    {
+      "company": "Pearl Abyss",
+      "color": "#a855f7",
+      "title": "<strong>童心满满！Pearl Abyss《DokeV》新预告片公开</strong>",
+      "source": "인벤",
+      "date": "12.16",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE56OUFzZ2Zmd0JtR2g3UG9naVd1UjNmQ25QYnNsUHl0RlF3MjY4SE1wMGY3eWI0OTk3cHVXeV9ZMFpXTXA3NW5uckxvSGsyZGtqTkZxNGVmajZRRVJPcHc?oc=5",
+      "rawTitle": "동심 가득! 펄어비스 '도깨비' 신규 트레일러 공개",
+      "publishedAt": "2026-12-16T14:21:06.000Z",
+      "fetchedAt": "2026-12-18T09:02:16.362Z"
+    },
+    {
+      "company": "Pearl Abyss",
+      "color": "#a855f7",
+      "title": "<strong>[游戏追踪] “期待子公司化”DoubleU Games↑，“新作公开后调整”Pearl Abyss↓</strong>",
+      "source": "경향게임스",
+      "date": "12.17",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8yeXNCZVFBS01yeFM1TGJpdklQNlFJQ0tUMC12dVIxdlNwdFdUckdnaWlTOEZiQjBYMlZmaGhzSkJhVDJJZjRjOE9RWlhGbkhaOElRaXgteU9WOW9DQWk3OWNtWjRiY09Va3lMVA?oc=5",
+      "rawTitle": "[게임스토커] ‘자회사화 기대’ 더블유게임즈↑, ‘신작 공개 후 조정’ 펄어비스↓",
+      "publishedAt": "2026-12-17T07:08:45.000Z",
+      "fetchedAt": "2026-12-18T09:02:16.362Z"
+    },
+    {
+      "company": "Pearl Abyss",
+      "color": "#a855f7",
+      "title": "<strong>[特色股] Pearl Abyss苦等5年的《DokeV》公开……股价跌12%左右</strong>",
+      "source": "Chosunbiz",
+      "date": "12.17",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcC1fOVNuTS1GYXdLLWFlWWNfaEFjSW1PR1ZTMFBTVnlxcFp0cnhqamRRdzgxdHd6QWJjc2sxblhqdk9DdUZLcEVfdml5OFI0UzFPVU01Q1JZaW9xVVM2N00yR01LNVBVdkR1LU4weVlUNDZjTC1fSWo3VG1IRFZPTW5uRVBuWjFW0gGcAUFVX3lxTFBnRnc4QUdpZ0hFc2hfdDhTcjNIUGI2M1N4TlZrc1RHUy1jQ3lwaTBTWk5JOEo3ZTZMekF3VDVSVXVob2JEVjBpYTByNUlqblN4RWNpRjNfcWh4aEVxbGhhTWRUYlBOeHAxVGxhUlk3TW5sS2kzaV9oUk1JZWVhb1F1UFctS3FYMVlBTzVyc183aU1PX2Npc0E1dXZhNg?oc=5",
+      "rawTitle": "[특징주] 펄어비스, 5년 기다린 ‘도깨비’ 공개했지만…주가 12%대 하락",
+      "publishedAt": "2026-12-17T00:21:00.000Z",
+      "fetchedAt": "2026-12-18T09:02:16.361Z"
+    },
+    {
+      "company": "Pearl Abyss",
+      "color": "#a855f7",
+      "title": "<strong>Pearl Abyss《DokeV》揭开面纱……明日公开实机视频</strong>",
+      "source": "디지털포스트",
+      "date": "12.15",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DME5ZRE5jeXBINlUta2tBaHl1ZXV1Z0V4YkZJODl4WmJjcENKeVRXTWxGb2NTSlBmN29zNFU1b0dlRmZxeXhxVko1NmowWUxnX0x3cHJpSGFCaWFOekRFa0cxR3gyTHpkelR3?oc=5",
+      "rawTitle": "펄어비스 '도깨비' 베일 벗는다... 내일 플레이 영상 공개",
+      "publishedAt": "2026-12-15T02:17:03.000Z",
+      "fetchedAt": "2026-12-18T09:02:16.361Z"
+    },
+    {
+      "company": "Krafton",
+      "color": "#f59e0b",
+      "title": "<strong>Krafton公开《Palworld Mobile》开发近况……原作自由度加上移动端便利性</strong>",
+      "source": "파이낸셜투데이",
+      "date": "12.18",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zQk45dXZVSEpjeFJtX01xc016NFpibHYwLTJlU01SYlo4RlRSTHBicjBHVV8zdGJuYXduVnVvUmltSnFodV9NVVMtTnBHa0p5LUhGa056bXN2N053MjFUTjdmc3g3Sk1KY0HSAW5BVV95cUxQQWdYQUZyODRPLUpXUU1DTkpfckZLVkd1cjNmUlhjaktaQVowNmMwdlhKM2cxOWFKWWd4ZWpZRGZhU1hmbDFuNm9kTUFaZDdBaURrVW5tNVJ1NjFfMGJfY0o4X3JnZDE1VVEtZkF5QQ?oc=5",
+      "rawTitle": "크래프톤, ‘팰월드 모바일’ 개발 근황 공개...원작 자유도에 모바일 편의성 더한다",
+      "publishedAt": "2026-12-18T07:49:05.000Z",
+      "fetchedAt": "2026-12-18T09:02:16.361Z"
+    },
+    {
+      "company": "Krafton",
+      "color": "#f59e0b",
+      "title": "<strong>青松郡向Krafton·The Promise颁发山火受灾居民支援感谢牌</strong>",
+      "source": "시사코리아저널",
+      "date": "12.18",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YYWJXY0N0WnI3ZVl6TGIwaWpPR0NDbkREWThuN0dGRjRCQ3BTMUN4WlhNa1JKaG44bjlwRHhIMEhjNGlISkRSLXFzZlMyZHh6YXZiTVlJaU40RzZmZVZ4a1pzdHhNeExa?oc=5",
+      "rawTitle": "청송군, 크래프톤·더프라미스에 산불 피해 주민 지원 감사패 전달",
+      "publishedAt": "2026-12-18T05:36:52.000Z",
+      "fetchedAt": "2026-12-18T09:02:16.360Z"
+    },
+    {
+      "company": "Krafton",
+      "color": "#f59e0b",
+      "title": "<strong>Krafton《inZOI》新下载内容“向着星辰”上线</strong>",
+      "source": "한국아이닷컴",
+      "date": "12.18",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2cm5yT0xRX1hVbHdXYUJISHNPQjVmRk9OOFlkeWJCd3hwblR1R0RsWFpCN2ptaFRtOVFPekczUU5xRnZqRGZpbVJvVF81T09MWGZ5T2JDYXZxZWxYb2ZSQnFPdE5NVFpIQVZr0gFvQVVfeXFMTTFjVmZYVUxHQnFEZUhYbTh3b1VLX0N6Y3F2TmFwbmk5MzRxeXppeWp2bGU3eUdxX21qWU5OVVdKSlMzSHFYaGhSYnlEa3V3bHZKUzBXQ0VDMTZIaXJNZUx1S0V5Y0FqUnpCd2lfR1lv?oc=5",
+      "rawTitle": "크래프톤 '인조이', 신규 다운로드 콘텐츠 '스타를 향해' 출시",
+      "publishedAt": "2026-12-18T06:35:03.000Z",
+      "fetchedAt": "2026-12-18T09:02:16.360Z"
+    },
+    {
+      "company": "Krafton",
+      "color": "#f59e0b",
+      "title": "<strong>[游戏NOW] Pearl Abyss·Krafton·Nexon·Smilegate·Kakao Games</strong>",
+      "source": "위키리크스한국",
+      "date": "12.18",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CbjFWcndUREdNaHlSczZCN3Y0Z21ZNTdZX1FoTlQzc0k2QzNJSzJUN1JCQ05PZ0VxVHdYajN0YmZoQUY4Q18yUXBETlk1NktPRm9kWHdCVVd2X085blNnMXdjTXhXa29ydC1KT2FDRGM?oc=5",
+      "rawTitle": "[게임 NOW] 펄어비스·크래프톤·넥슨·스마일게이트·카카오게임즈",
+      "publishedAt": "2026-12-18T07:51:25.000Z",
+      "fetchedAt": "2026-12-18T09:02:16.360Z"
+    },
+    {
+      "company": "Krafton",
+      "color": "#f59e0b",
+      "title": "<strong>Krafton《inZOI》新DLC新增演员·偶像职业</strong>",
+      "source": "스트레이트뉴스",
+      "date": "12.18",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE42NXotbXFEb2Q4bVhhYm5WRDR2Z3duLXVLQ1Y2MF8yM0toaHI2R0xmT0lFNF94LXExTDd1ZVNjcXJHU0Y0R3lORk1yeURfTks3c3R4N01ZTlNrYnlEOGFGRnVZS09LN3NsTG8xdFo3NzlsTGvSAXdBVV95cUxQTmJfZ0JxRVhDdDA2ZzFUQ19KOTFDX2RISFpvOHFRTkZkR05jeXFiS0pjLVJBbXJEaDNOTy1XT1NXZzduZGJ3U0tqNGtvOVpyZTkyM1JZOVNuNEFIRjdqV2JTUG0tWlVjc1BhODFLX2diNnJRNXgwQQ?oc=5",
+      "rawTitle": "크래프톤 '인조이', 신규 DLC로 배우·아이돌 커리어 추가",
+      "publishedAt": "2026-12-18T06:51:30.000Z",
+      "fetchedAt": "2026-12-18T09:02:16.359Z"
+    },
+    {
+      "company": "Krafton",
+      "color": "#f59e0b",
+      "title": "<strong>Krafton《inZOI》DLC“向着星辰”免费提供……本体20%折扣</strong>",
+      "source": "지디넷코리아",
+      "date": "12.18",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9iUUt1ekJkMTZaSmxvVVlFcHFQXzRFbVZfZ2tyZXRlUmlDUEhXOWNTbW5wZkFBV090LTN3bFh2dHFEZUN1alJfWVFrXzFWeG11bFdfNVJB?oc=5",
+      "rawTitle": "크래프톤 ‘인조이’, DLC ‘스타를 향해’ 무료 제공…본편 20% 할인",
+      "publishedAt": "2026-12-18T08:05:01.000Z",
+      "fetchedAt": "2026-12-18T09:02:16.358Z"
+    },
+    {
+      "company": "NC",
+      "color": "#3b82f6",
+      "title": "<strong>NCSoft时隔3年重新转为金泽辰单独代表……加快决策速度</strong>",
+      "source": "톱데일리",
+      "date": "12.18",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE01SEVXYy0tT3BzR2VFM3hmanlycjZ6MzhwUnVpQmtzU0pnZzRmU1VxNUhZVkdqalpsRFhNSUtBQzBENHdGSG1lSkgwOXNSeURa?oc=5",
+      "rawTitle": "엔씨, 3년 만에 김택진 단독대표로 재전환…의사결정 속도 높인다",
+      "publishedAt": "2026-12-18T01:44:00.000Z",
+      "fetchedAt": "2026-12-18T09:02:16.358Z"
+    },
+    {
+      "company": "NC",
+      "color": "#3b82f6",
+      "title": "<strong>业绩反弹的NCSoft时隔3年转为金泽辰单独体制</strong>",
+      "source": "뉴스;트리",
+      "date": "12.18",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5iTUM4OFo1MjNuRmw4Qks1bXJmZ2o0bzdSZEZpR253QXk2ekY4UzV5TGpqTTdRY0p6eHo3SEhNV3JONVpfTDVqdkxCV2ZHZmtBczRIY29BTS04anpqTTNYcENR?oc=5",
+      "rawTitle": "실적반등한 엔씨, 3년 만에 김택진 단독체제로 전환 - 뉴스;트리",
+      "publishedAt": "2026-12-18T02:02:15.000Z",
+      "fetchedAt": "2026-12-18T09:02:16.358Z"
+    },
+    {
+      "company": "NC",
+      "color": "#3b82f6",
+      "title": "<strong>NCSoft斥资1683亿韩元收购移动休闲平台“Scrambly”</strong>",
+      "source": "인포스탁데일리",
+      "date": "12.17",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84bGNqNVVHeE5BTUZmVjZ2UnZ2WnE5aEp1V2FfTmFfMjU1Ri15bFZkcDVPdEhqOEtCcDVWcEhOOEs1aFFOam9zT3hydDgtVElvVFZQbzdlZTBJbFE5UjRzTFBub1k1ME9LdHVXcnRxS1NKdS0wMUE?oc=5",
+      "rawTitle": "엔씨, 1683억원 투자로 모바일 캐주얼 플랫폼 '스크램블리' 인수",
+      "publishedAt": "2026-12-17T23:32:00.000Z",
+      "fetchedAt": "2026-12-18T09:02:16.357Z"
+    },
+    {
+      "company": "NC",
+      "color": "#3b82f6",
+      "title": "<strong>NCSoft延续《天堂》《Aion 2》热度……以“Horizon”拓展版图</strong>",
+      "source": "1코노미뉴스",
+      "date": "12.18",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYZDRmV3FLNFpjaS1hRWh0cE8talNGVTBSdTR2RVNVUWJYVHIyUTNkNlNXQU1EbDlEamo0TVVPUHRDQjZXZWxaOXYyVGE1QXE0M2g2UlBjbk15V1k2cVRvREtqVW5sNWNEcVBOREpwRng?oc=5",
+      "rawTitle": "엔씨, 리니지·아이온2 흥행 잇는다…'호라이즌'으로 영토 확장",
+      "publishedAt": "2026-12-18T03:41:03.000Z",
+      "fetchedAt": "2026-12-18T09:02:16.357Z"
+    },
+    {
+      "company": "NC",
+      "color": "#3b82f6",
+      "title": "<strong>NCSoft明年起转为金泽辰创始人单独代表体制</strong>",
+      "source": "사이렌스",
+      "date": "12.18",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9LV2lvVlpsU1VyajZBUkF5VUUxMWwyT0FNaE1Ub1AxWkNxUGJQUmtZQ2NIZFRac1lfUklvMWtEN0xJTXhWc3BkbExWcklES28?oc=5",
+      "rawTitle": "엔씨(NC), 내년부터 김택진 창업자 단독대표 체제로 전환",
+      "publishedAt": "2026-12-18T02:08:23.000Z",
+      "fetchedAt": "2026-12-18T09:02:16.357Z"
+    },
     {
       "company": "Pearl Abyss",
       "color": "#a855f7",
@@ -4471,218 +4697,31 @@
       "rawTitle": "벤틀리, 배틀그라운드 모바일에 등장",
       "publishedAt": "2026-11-27T07:14:13.000Z",
       "fetchedAt": "2026-11-27T09:01:59.322Z"
-    },
-    {
-      "company": "Krafton",
-      "color": "#f59e0b",
-      "title": "<strong>[研报简报]Krafton，\"PUBG 10周年与多作联动\"目标价310,000韩元 - Daol投资证券</strong>",
-      "source": "뉴스핌",
-      "date": "11.27",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5PYzlLYVRzU29ZUlJGaFlmazRyNFhkSWtPTS13cDVWNHNWS28xQW03NkxTa2Q2RmstdTQtaXp5TDkxT3Yxd2VhZmtSSzZtRnpvTWxjdW9jelp5akVf?oc=5",
-      "rawTitle": "[리포트 브리핑]크래프톤, 'PUBG 10주년과 다작의 콜라보' 목표가 310,000원 - 다올투자증권",
-      "publishedAt": "2026-11-27T04:41:00.000Z",
-      "fetchedAt": "2026-11-27T09:01:59.322Z"
-    },
-    {
-      "company": "NC",
-      "color": "#3b82f6",
-      "title": "<strong>NC《Aion2》一周年纪念专辑发行…收录49首曲目 - 韩联社韩民族中心</strong>",
-      "source": "연합뉴스 한민족센터",
-      "date": "11.23",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1SaVg2ekhEbndhTTdaMmNFNEFtRTMzcUEwU0tyMk9vd0YxQzRQTWI4STJNaXU5Y1ppZVBFT1pjaXJHd0FlczJjaS11MV9TWVZmTndndmZVajJXRzBhXzJIOGNVTzQ0N2NqRThJaHBaTUdKcnAz?oc=5",
-      "rawTitle": "엔씨 '아이온2' 1주년 기념 앨범 발매…49곡 수록 - 연합뉴스 한민족센터",
-      "publishedAt": "2026-11-23T01:00:22.000Z",
-      "fetchedAt": "2026-11-27T09:01:59.322Z"
-    },
-    {
-      "company": "NC",
-      "color": "#3b82f6",
-      "title": "<strong>NC《Aion2》在华\"四天付费会员破100万\"能否再创辉煌</strong>",
-      "source": "마이데일리",
-      "date": "11.27",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MVEZLNXVCdEhSallfc3o3REFEdVNXRF9nMHNtT1I4QWNMejIxZklwbG0ydDBQYjJkNUFNX2R4NFV6aVZZcVJ4MlZ4N1VpQWpLMFdOenJmU0Iway1JT1FwYg?oc=5",
-      "rawTitle": "엔씨 ‘아이온2’, 中서 ‘나흘 만에 유료회원 100만명’ 흥행 다시 쓸까",
-      "publishedAt": "2026-11-27T02:16:53.000Z",
-      "fetchedAt": "2026-11-27T09:01:59.321Z"
-    },
-    {
-      "company": "Nexon",
-      "color": "#22c55e",
-      "title": "<strong>[11月19日] Nexon《冒险岛》与Blue Archive联动等游戏业界热点</strong>",
-      "source": "게임플",
-      "date": "11.19",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jdDhNRzQzWDRyNmhEenZNTENqcmV1c2laYTNscV9jMWpXa2d0ZTlrOFl0Q1ZGX1RZZlJrYW5LREVobDg0OWpmdzRlU3FkckdNWm9kTE1sNnBzZmtSUThKMHZra0xfbHk0MEFMTw?oc=5",
-      "rawTitle": "[11월 19일] 넥슨 ‘메이플스토리’, ‘블루 아카이브’ 컬래버레이션 실시 등 게임 업계 핫클립",
-      "publishedAt": "2026-11-19T14:10:05.000Z",
-      "fetchedAt": "2026-11-27T09:01:59.321Z"
-    },
-    {
-      "company": "Nexon",
-      "color": "#22c55e",
-      "title": "<strong>Nexon《Azur Promilia》上线…继Blue Archive后再度扩展：企业·产业</strong>",
-      "source": "재경일보",
-      "date": "11.26",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1PYmpoMXZNYjVkVUtCbkducDk4Ym9ickt5T3dJN0MtM2ZPYzBVR0FCOS1mX1JKQktFQlVvNW5oSkVtXzc4VnVCSFVuQQ?oc=5",
-      "rawTitle": "넥슨 아주르 프로밀리아 출시…블루아카이브 이어 확장 : 기업·산업",
-      "publishedAt": "2026-11-26T23:20:00.000Z",
-      "fetchedAt": "2026-11-27T09:01:59.320Z"
-    },
-    {
-      "company": "Shift Up",
-      "color": "#ff6b9d",
-      "title": "<strong>生化危机创始人三上真司表示希望AI完全消失</strong>",
-      "source": "games.gg",
-      "date": "11.23",
-      "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxPM1lOd2xJTFF0aUl0OE5HRFFUVmRJUXcxbWtIX3ZNZmF2cmN1eldDRVRXMlBBbmZka0JMMFZLNy1SaXVIb2ppTlFaTjBON3FhalEzRjJJMmY2ZElmWUh3TlFOdU5RQVM2RXdPUkc5UE9EemxXTFVYMi02TWtyMkMyU0Q1ajFyMkcteXVVZDl3cGNyZG4xQkROblRqSFlSMWptNU95c3JPU21NNFhHb1lCQUl4eGNJa1ZHT2RyZEhmMGNTNDVwN1lVc0V2a3NOMU5SQVZWdUZDR1o5V3NPaXRBQ0QwWkNhOF9DQi14UXRUd2ZjeVhkUUhuemtHUk92YXRBRmZCRWhHQmJHRTU1Y1ZhR1oxS3ZaQk9TSlVYajc4VkZaejJRZEh2dEYyQ08yUFowRHhUeGM1cTZZN0hrR2JBRGgwX3VKdDRQVXJrcFlqWnJDUzQ?oc=5",
-      "rawTitle": "레지던트 이블 창시자 미카미 신지 디렉터, AI 완전히 사라졌으면 좋겠다고 밝혀",
-      "publishedAt": "2026-11-23T16:51:11.000Z",
-      "fetchedAt": "2026-11-27T09:01:59.320Z"
-    },
-    {
-      "company": "Pearl Abyss",
-      "color": "#a855f7",
-      "title": "<strong>Pearl Abyss携手黑色沙漠冒险家支持印尼学校重建</strong>",
-      "source": "인벤",
-      "date": "11.25",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5EZlc1N0VoVTlvQWJwU1l6WmxVNHR2R3FhUi16alZUYlRad3BEMl9WcnlBX050al9qNVEwWVFIbGpfcXd3ZVV0cHhLc3RhUVhGV0thWU9jOWJxQW5FQmc?oc=5",
-      "rawTitle": "펄어비스, 검은사막 모험가와 인도네시아 학교 복구 지원",
-      "publishedAt": "2026-11-25T02:00:18.000Z",
-      "fetchedAt": "2026-11-26T09:01:52.112Z"
-    },
-    {
-      "company": "Krafton",
-      "color": "#f59e0b",
-      "title": "<strong>IVE登陆PUBG战场…合作新曲“Renegade”12月2日发行</strong>",
-      "source": "국제뉴스",
-      "date": "11.26",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NWnVsOS1QdlNVM09qLXhVUnAybm5BM2xyaENiWm02SHM0NEMwVjNrUnRfdnBoYnNvNjFqOXFPMElUeGhQLVR2RFA3bkh2dFhodWl1SjVyY1BMcGI4ZUM1YkViYjVXWTVjUHNsN1Rn?oc=5",
-      "rawTitle": "아이브, 배틀그라운드 전장에 등장...협업 신곡 '레니게이드' 12월 2일 발매",
-      "publishedAt": "2026-11-26T02:34:30.000Z",
-      "fetchedAt": "2026-11-26T09:01:52.112Z"
-    },
-    {
-      "company": "Krafton",
-      "color": "#f59e0b",
-      "title": "<strong>“争夺PUBG之巅”…最高级别电竞大赛“2026 PMGC”开幕</strong>",
-      "source": "문화일보",
-      "date": "11.26",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE42bEZGSDFGLTJEVGdvMk5iZmVkTzNpS1JKcXdpZUtHV0ctUXp0U0VOekxqVDVFcHQtV0FQcWxoU2lnZlJFZmVMdWRwUnVKNDJZ?oc=5",
-      "rawTitle": "“배틀그라운드 정상 가린다”…최상위 e스포츠 대회 ‘2026 PMGC’ 개막",
-      "publishedAt": "2026-11-26T06:09:30.000Z",
-      "fetchedAt": "2026-11-26T09:01:52.111Z"
-    },
-    {
-      "company": "Krafton",
-      "color": "#f59e0b",
-      "title": "<strong>Krafton“BGMI Air”在Google Play开启公测</strong>",
-      "source": "더구루",
-      "date": "11.26",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ORDN1OHpBOFlLMHZ4OU84VVJJaFotdlVJc3BpcE8zUlFhZVVIR0xPUW1KNWt2THBudFdqb182WVczWjZMNFRLblg4WGlGTkIwc1d5NEg0Y1B5X2ViT2hsNUxudw?oc=5",
-      "rawTitle": "크래프톤 'BGMI 에어', 구글플레이서 오픈 베타 시작",
-      "publishedAt": "2026-11-26T02:11:50.000Z",
-      "fetchedAt": "2026-11-26T09:01:52.111Z"
-    },
-    {
-      "company": "Krafton",
-      "color": "#f59e0b",
-      "title": "<strong>PUBG Mobile携手宾利…新增3款豪华车型</strong>",
-      "source": "중앙일보",
-      "date": "11.26",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mVm9yNmZrZDlMa05HeEZmQ2E3QVI5RlEzSzVNOE5seE44Tk1ZOE9oWnhSYXdqcjNKM0ZsSjFJd01zVGVPbmtoUWRKbFdKUVl2aVlpaEJR?oc=5",
-      "rawTitle": "배틀그라운드 모바일, 벤틀리와 협업…럭셔리카 3종 추가",
-      "publishedAt": "2026-11-26T05:30:00.000Z",
-      "fetchedAt": "2026-11-26T09:01:52.111Z"
-    },
-    {
-      "company": "Krafton",
-      "color": "#f59e0b",
-      "title": "<strong>PUBG Mobile最高级别国际赛事在土耳其开幕</strong>",
-      "source": "연합뉴스",
-      "date": "11.26",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fdkMzMUtVYllRczlTRDhuSnFKSTBUY0cwU2dVbXdtVDJKZUNqTnBfOXh4UWowVVZkdjlnWE0zT0JYSU8tTnZCU3d6RG5BVzFXLVBSOTFYcnRKUTTSAWBBVV95cUxPV2tBMEkzU09UcDJXQk9EcF9UYmFrZDJ3MDJFbkdpcTBoTkY0VWdHWUtORG9faElTSVJRYVZuT1JVYTdZWmJJWjNuY3NweGZwRXc5TG1CckwycWtYcjZ4aUo?oc=5",
-      "rawTitle": "배틀그라운드 모바일, 튀르키예서 최상위 국제대회 개막",
-      "publishedAt": "2026-11-26T06:22:41.000Z",
-      "fetchedAt": "2026-11-26T09:01:52.111Z"
-    },
-    {
-      "company": "Krafton",
-      "color": "#f59e0b",
-      "title": "<strong>Krafton PUBG Mobile世界大赛开幕…总奖金300万美元</strong>",
-      "source": "뉴스핌",
-      "date": "11.26",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2MjdMRFR6Nzg5Vmg3Y1hqTUx2aEc3RjJ3WkozY09sdGxUbnU1SlozaVZ5Z29aMUpvT3RLbTZGbTlvUUxRSzVSVTByVDlNMFRZZVpPUXRGM25rV3pY?oc=5",
-      "rawTitle": "크래프톤, 배틀그라운드 모바일 세계대회 개막…총상금 300만달러",
-      "publishedAt": "2026-11-26T06:31:00.000Z",
-      "fetchedAt": "2026-11-26T09:01:52.110Z"
-    },
-    {
-      "company": "Krafton",
-      "color": "#f59e0b",
-      "title": "<strong>Krafton举办总奖金300万美元的“2026 PMGC”</strong>",
-      "source": "지디넷코리아",
-      "date": "11.26",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RV1Z5MWNVNVZISTZidGdJbVNGMVZzd0VxTFpDWGw0U3c2Nmc0WVo1N0hMOTlzOEtfR3VRa3VyZnhPM0c3OHctQzRmbmJZYllDNkN0WklB?oc=5",
-      "rawTitle": "크래프톤, 총상금 300만달러 규모 '2026 PMGC' 개최",
-      "publishedAt": "2026-11-26T07:05:01.000Z",
-      "fetchedAt": "2026-11-26T09:01:52.110Z"
-    },
-    {
-      "company": "NC",
-      "color": "#3b82f6",
-      "title": "<strong>新闻 - NCSoft Aion2荣获“2026韩国游戏大奖”最优秀奖·人气游戏奖</strong>",
-      "source": "NC",
-      "date": "11.17",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVjJMbmlyU3BNVGgwUEQ0dXFvYVRuSWlfeUJETmwwci1mWTBjal9xZzJNRnRFUTduRnB0dHQ1UUR5NDdXS2gxandHQUdPUTMtU3dtM0N3cFB0a01zTmFDNnBVNmRGcjctQzdwbVlBODV6RmhTT25lTW94cU5IZzNVeXY4QUU4NHkxdWFOTGJxSjFiZjFMcjlZRnZ3?oc=5",
-      "rawTitle": "뉴스 - 엔씨 아이온2, ‘2026 대한민국 게임대상’ 최우수상·인기게임상 수상",
-      "publishedAt": "2026-11-17T15:49:09.000Z",
-      "fetchedAt": "2026-11-26T09:01:52.110Z"
-    },
-    {
-      "company": "NC",
-      "color": "#3b82f6",
-      "title": "<strong>“大哥们直播就做了41次”…Aion2“人气奖”实至名归</strong>",
-      "source": "한국경제",
-      "date": "11.22",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TRGk3YmRsT0tVREIzQkJFTmZITm1XQXU3MDctUUI4UXVCQ1JLUXhldC11TENrMWpTNU1McHJxWU9kRXRrajNZeDNWejYzck5kdnUyMkk3dGhZUQ?oc=5",
-      "rawTitle": "\"형님들 생방송만 41번\"…아이온2 '인기상' 이유 있었네",
-      "publishedAt": "2026-11-22T13:00:18.000Z",
-      "fetchedAt": "2026-11-26T09:01:52.110Z"
-    },
-    {
-      "company": "NC",
-      "color": "#3b82f6",
-      "title": "<strong>新闻 - NCSoft“天堂经典”公开第二季蓝图“超越原作世界观，扩展天堂IP”</strong>",
-      "source": "NC",
-      "date": "11.23",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZERTcEw4em9YUXZXWk1WUEQ0SlNTcVZpRTlJUUw3cG9Qb0lROHlpNFExTGZCanZfNzY0dldTZFprcG9COHdLbEJ4eXBGV1VnZG1iWGpzS1ZFWWVjS3kyR204YTZXdE45bUZFWVhGS1oxOGtQMWphTnhUV1RkZDgwUDBoNXNRUWRucmZEdEgxdmdMckg0ZDdoeU9B?oc=5",
-      "rawTitle": "뉴스 - 엔씨 ‘리니지 클래식’, 시즌2 청사진 공개 “원작 세계관 넘어 리니지 IP 확장”",
-      "publishedAt": "2026-11-23T11:12:00.000Z",
-      "fetchedAt": "2026-11-26T09:01:52.109Z"
-    },
-    {
-      "company": "NC",
-      "color": "#3b82f6",
-      "title": "<strong>NCSoft“天堂庆典”圆满落幕…1.6万名用户齐聚亚丁城</strong>",
-      "source": "아시아경제",
-      "date": "11.26",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43Q3ZDWnNPa2lIdEtuWG1iMUwxMGI1RnYtXzVRUXRJSnFCM0p4Y2lNS3FvWDV3dE9fRkptc2FtNlRDSnVQb3lwMmlJNkdtZ3E4S1BZX2J6VlVVMWRrRno2cg?oc=5",
-      "rawTitle": "엔씨 '리니지 페스티벌' 성료…이용자 1.6만명 아덴성 모였다",
-      "publishedAt": "2026-11-26T01:38:46.000Z",
-      "fetchedAt": "2026-11-26T09:01:52.109Z"
-    },
-    {
-      "company": "NC",
-      "color": "#3b82f6",
-      "title": "<strong>NCSoft举办首届“天堂整合庆典”…1万6千734名用户齐聚亚丁城</strong>",
-      "source": "청년일보",
-      "date": "11.26",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8tTDhxRW5JaE1uOGU4c2JDM241X3ZqTDZhVThvR3Y3TVRDdld3R0F0VG9UTmk3czVrY0E1bDZsUzFHSFEtVXZ2dzZha1NyRUZBdUJoei1iUkpYUmVMQnJFNlJWUzlmcm8?oc=5",
-      "rawTitle": "엔씨, 첫 '리니지 통합 축제' 개최…이용자 1만6천734명 아덴성 집결",
-      "publishedAt": "2026-11-26T01:35:00.000Z",
-      "fetchedAt": "2026-11-26T09:01:52.108Z"
     }
   ],
   "industryNews": [
+    {
+      "company": "六大游戏公司",
+      "color": "#6b7280",
+      "title": "<strong>12月17日收盘行情 | KOSPI 5,153 机构买入推动上涨2.26%</strong>",
+      "source": "티스토리",
+      "date": "12.17",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9uaklVNmdaek9XSXdaVHdyZzRRT2tnQU9zZ3JwdjdOY1p1ZGFrTDFWQjBCdjRCckNIWF9jY204VEE0QVpEMGZCOA?oc=5",
+      "rawTitle": "12월 17일 장 마감 시황 | 코스피 5,153 기관 매수에 2.26% 상승",
+      "publishedAt": "2026-12-17T10:00:02.000Z",
+      "fetchedAt": "2026-12-18T09:02:16.363Z"
+    },
+    {
+      "company": "六大游戏公司",
+      "color": "#6b7280",
+      "title": "<strong>“游戏在更新，监管原地踏步”……政府·业界齐声呼吁改善游戏产业监管</strong>",
+      "source": "테크M",
+      "date": "12.08",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1GQmR0dFVWNzNaZEQyX3dZelNLMkhXX3dVMlJtbFF1bFp5YjlHRDFVcFplbkh4TmVRNGl2eDNVZ1YydFV2YzVlU0ljaXJPdkFlQnJxRFFtaTFndVVhRHE1SkFZUXdiUdIBakFVX3lxTE5tMjhEekExbUh3SnVQTGlvSnJIa1hjWWNqTGVpS3NCMmhXM0p1aHhiWWlIdDdjcUdybUxFMnBNRE0ydm1GejJyTGp2cWhtSlhPTUVoc2t6UGJGaEFCdGJOYTQ5ODBXX2VOREE?oc=5",
+      "rawTitle": "'게임은 업데이트 되는데 규제는 제자리'...정부·업계, 게임산업 규제 개선 한 목소리",
+      "publishedAt": "2026-12-08T08:00:00.000Z",
+      "fetchedAt": "2026-12-18T09:02:16.363Z"
+    },
     {
       "company": "六大游戏公司",
       "color": "#6b7280",
@@ -6614,22 +6653,6 @@
       "source": "Histoire pour tous",
       "date": "09.17",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcTRKV3FVdDJYT2lfWnAxTW5DYU9vWXBHcndYZXdFbU8tSU9LZDI1SndfYmJvbml1MXlKcFAtRjZ6MlowdlJ5WU1oVnZjZTZmM0ppa1FXSm9uenpYdWE1Y2tiS3owTlAwbXlNWkpCZm0zaGJWNk9mT0pzWVZkVTU3M1FoODdXOHpmR2lUdkgwUl84STdycXo1ZTB3VlMyYVREaE1wSGpQNGFKQmRYcWpFSktUWQ?oc=5"
-    },
-    {
-      "company": "六大游戏公司",
-      "color": "#6b7280",
-      "title": "<strong>K游戏成东京电玩展“大金主”…参展商暴增2.5倍</strong>",
-      "source": "연합뉴스",
-      "date": "09.17",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DTDdXbDI5SkhMMWNKM2oxbEpFOHJuZlVhRzBNeFlpSTBzX1ZQMlR5dEJCQzFvd29QTGp5UU1EbzRXSUZOZGZEMXdzZU1wNU5LbnU5Z0VnZjk2TE3SAWBBVV95cUxPcGxneW5XbEZOZmtrcjRLM1lhZ24tbXVhVkhlVDJzbFBrVkYwNWR4RjdUc0oxajNUMTJDVHN5eE9yUFo1RF9wVGxlSmVFY0R5MFFtMUQyekZhMHEyM25wSkY?oc=5"
-    },
-    {
-      "company": "六大游戏公司",
-      "color": "#6b7280",
-      "title": "<strong>[游戏业界动态] TGS新作竞争…秋季更新与中秋活动接连登场</strong>",
-      "source": "이코리아",
-      "date": "09.17",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBJc1QxNlBEUnB3Z0tFM3dEczNUel9XcURqQlNEaExUN3k1LTlYY2dQQW44YnRWaGs1WUtnLVVzbl9jOEZVcE5mWnVZUGVjNEk3SFJfamxLQ3NSem1JbjM1ckhLU2pCNnU5V1QtaGJKNA?oc=5"
     }
   ]
 }
