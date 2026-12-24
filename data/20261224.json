@@ -1,0 +1,1009 @@
+{
+  "meta": {
+    "date": "20261224",
+    "dateDisplay": "12月（截至24日）",
+    "fetchedAt": "2026-12-24T09:01:34.031Z",
+    "source": "Naver Finance / Multi-source v3",
+    "updateCount": 6
+  },
+  "shiftUp": {
+    "code": "462870",
+    "name": "Shift Up",
+    "color": "#ff6b9d",
+    "price": "28,900",
+    "previousClose": "29,250",
+    "high": "29,450",
+    "low": "28,600",
+    "change": "-350",
+    "changePercent": "-1.20%",
+    "changeClass": "down",
+    "per": "N/A",
+    "pbr": "-",
+    "marketCap": "-",
+    "_allHistory": [
+      {
+        "date": "20260831",
+        "open": 32800,
+        "high": 32800,
+        "low": 32000,
+        "close": 32650,
+        "volume": 27359,
+        "foreignRate": 36.95
+      },
+      {
+        "date": "20260901",
+        "open": 32450,
+        "high": 33600,
+        "low": 32100,
+        "close": 33050,
+        "volume": 30366,
+        "foreignRate": 36.96
+      },
+      {
+        "date": "20260902",
+        "open": 32050,
+        "high": 33050,
+        "low": 32050,
+        "close": 32650,
+        "volume": 36548,
+        "foreignRate": 36.98
+      },
+      {
+        "date": "20260903",
+        "open": 32500,
+        "high": 32650,
+        "low": 31500,
+        "close": 32000,
+        "volume": 53050,
+        "foreignRate": 36.94
+      },
+      {
+        "date": "20260904",
+        "open": 32000,
+        "high": 32200,
+        "low": 31500,
+        "close": 31850,
+        "volume": 20591,
+        "foreignRate": 36.95
+      },
+      {
+        "date": "20260907",
+        "open": 31750,
+        "high": 31800,
+        "low": 31000,
+        "close": 31550,
+        "volume": 33524,
+        "foreignRate": 36.94
+      },
+      {
+        "date": "20260908",
+        "open": 31600,
+        "high": 31700,
+        "low": 31000,
+        "close": 31200,
+        "volume": 32300,
+        "foreignRate": 36.91
+      },
+      {
+        "date": "20260909",
+        "open": 31050,
+        "high": 31250,
+        "low": 31000,
+        "close": 31250,
+        "volume": 26068,
+        "foreignRate": 36.88
+      },
+      {
+        "date": "20260910",
+        "open": 31400,
+        "high": 31900,
+        "low": 31200,
+        "close": 31500,
+        "volume": 23307,
+        "foreignRate": 36.89
+      },
+      {
+        "date": "20260911",
+        "open": 31200,
+        "high": 32200,
+        "low": 31200,
+        "close": 31400,
+        "volume": 28870,
+        "foreignRate": 36.89
+      },
+      {
+        "date": "20260914",
+        "open": 31100,
+        "high": 32700,
+        "low": 31000,
+        "close": 32350,
+        "volume": 62934,
+        "foreignRate": 36.93
+      },
+      {
+        "date": "20260915",
+        "open": 32250,
+        "high": 33300,
+        "low": 31800,
+        "close": 31950,
+        "volume": 37324,
+        "foreignRate": 36.93
+      },
+      {
+        "date": "20260916",
+        "open": 31900,
+        "high": 31950,
+        "low": 31350,
+        "close": 31550,
+        "volume": 23807,
+        "foreignRate": 36.9
+      },
+      {
+        "date": "20260917",
+        "open": 31400,
+        "high": 31550,
+        "low": 31050,
+        "close": 31450,
+        "volume": 18675,
+        "foreignRate": 36.88
+      },
+      {
+        "date": "20260918",
+        "open": 31500,
+        "high": 31650,
+        "low": 30800,
+        "close": 31050,
+        "volume": 42412,
+        "foreignRate": 36.83
+      },
+      {
+        "date": "20260921",
+        "open": 31550,
+        "high": 31600,
+        "low": 30650,
+        "close": 31000,
+        "volume": 23906,
+        "foreignRate": 36.79
+      },
+      {
+        "date": "20260922",
+        "open": 30900,
+        "high": 31100,
+        "low": 30550,
+        "close": 30900,
+        "volume": 39905,
+        "foreignRate": 36.75
+      },
+      {
+        "date": "20260923",
+        "open": 31050,
+        "high": 31850,
+        "low": 30850,
+        "close": 31300,
+        "volume": 37574,
+        "foreignRate": 36.76
+      },
+      {
+        "date": "20260928",
+        "open": 31150,
+        "high": 31700,
+        "low": 31150,
+        "close": 31550,
+        "volume": 19155,
+        "foreignRate": 36.79
+      },
+      {
+        "date": "20260929",
+        "open": 31550,
+        "high": 31900,
+        "low": 31000,
+        "close": 31400,
+        "volume": 31328,
+        "foreignRate": 36.79
+      },
+      {
+        "date": "20260930",
+        "open": 31100,
+        "high": 31450,
+        "low": 30700,
+        "close": 30750,
+        "volume": 37972,
+        "foreignRate": 36.75
+      },
+      {
+        "date": "20261001",
+        "open": 30700,
+        "high": 31300,
+        "low": 30700,
+        "close": 30950,
+        "volume": 19884,
+        "foreignRate": 36.77
+      },
+      {
+        "date": "20261002",
+        "open": 31150,
+        "high": 31300,
+        "low": 30650,
+        "close": 31000,
+        "volume": 25346,
+        "foreignRate": 36.75
+      },
+      {
+        "date": "20261006",
+        "open": 31000,
+        "high": 31350,
+        "low": 30500,
+        "close": 30900,
+        "volume": 29407,
+        "foreignRate": 36.74
+      },
+      {
+        "date": "20261007",
+        "open": 31000,
+        "high": 31500,
+        "low": 30600,
+        "close": 31000,
+        "volume": 29135,
+        "foreignRate": 36.76
+      },
+      {
+        "date": "20261008",
+        "open": 31350,
+        "high": 32500,
+        "low": 30250,
+        "close": 30550,
+        "volume": 41754,
+        "foreignRate": 36.71
+      },
+      {
+        "date": "20261012",
+        "open": 30600,
+        "high": 30650,
+        "low": 29900,
+        "close": 30100,
+        "volume": 26286,
+        "foreignRate": 36.71
+      },
+      {
+        "date": "20261013",
+        "open": 29750,
+        "high": 30450,
+        "low": 29000,
+        "close": 30000,
+        "volume": 61477,
+        "foreignRate": 36.75
+      },
+      {
+        "date": "20261014",
+        "open": 29900,
+        "high": 31000,
+        "low": 29900,
+        "close": 30400,
+        "volume": 31847,
+        "foreignRate": 36.76
+      },
+      {
+        "date": "20261015",
+        "open": 29900,
+        "high": 30900,
+        "low": 29200,
+        "close": 30000,
+        "volume": 42914,
+        "foreignRate": 36.78
+      },
+      {
+        "date": "20261016",
+        "open": 30450,
+        "high": 32150,
+        "low": 30300,
+        "close": 31600,
+        "volume": 86607,
+        "foreignRate": 36.85
+      },
+      {
+        "date": "20261019",
+        "open": 31100,
+        "high": 31650,
+        "low": 30450,
+        "close": 31400,
+        "volume": 35529,
+        "foreignRate": 36.86
+      },
+      {
+        "date": "20261020",
+        "open": 31400,
+        "high": 32150,
+        "low": 30700,
+        "close": 30850,
+        "volume": 30860,
+        "foreignRate": 36.88
+      },
+      {
+        "date": "20261021",
+        "open": 30800,
+        "high": 31200,
+        "low": 30700,
+        "close": 30850,
+        "volume": 19399,
+        "foreignRate": 36.89
+      },
+      {
+        "date": "20261022",
+        "open": 30850,
+        "high": 31700,
+        "low": 30500,
+        "close": 30700,
+        "volume": 26061,
+        "foreignRate": 36.9
+      },
+      {
+        "date": "20261023",
+        "open": 30700,
+        "high": 31100,
+        "low": 30150,
+        "close": 30150,
+        "volume": 50703,
+        "foreignRate": 36.9
+      },
+      {
+        "date": "20261026",
+        "open": 30500,
+        "high": 30500,
+        "low": 29100,
+        "close": 29700,
+        "volume": 35605,
+        "foreignRate": 36.86
+      },
+      {
+        "date": "20261027",
+        "open": 29700,
+        "high": 29950,
+        "low": 29150,
+        "close": 29600,
+        "volume": 20529,
+        "foreignRate": 36.87
+      },
+      {
+        "date": "20261028",
+        "open": 29550,
+        "high": 30000,
+        "low": 29300,
+        "close": 29650,
+        "volume": 24010,
+        "foreignRate": 36.87
+      },
+      {
+        "date": "20261029",
+        "open": 29750,
+        "high": 29800,
+        "low": 28800,
+        "close": 29550,
+        "volume": 42464,
+        "foreignRate": 36.88
+      },
+      {
+        "date": "20261030",
+        "open": 29500,
+        "high": 29950,
+        "low": 29000,
+        "close": 29200,
+        "volume": 21976,
+        "foreignRate": 36.88
+      },
+      {
+        "date": "20261102",
+        "open": 28300,
+        "high": 30300,
+        "low": 28300,
+        "close": 29700,
+        "volume": 42903,
+        "foreignRate": 36.89
+      },
+      {
+        "date": "20261103",
+        "open": 29700,
+        "high": 30850,
+        "low": 29700,
+        "close": 30450,
+        "volume": 44407,
+        "foreignRate": 36.89
+      },
+      {
+        "date": "20261104",
+        "open": 30250,
+        "high": 30800,
+        "low": 28900,
+        "close": 29700,
+        "volume": 58164,
+        "foreignRate": 36.88
+      },
+      {
+        "date": "20261105",
+        "open": 29350,
+        "high": 32300,
+        "low": 29350,
+        "close": 31500,
+        "volume": 142949,
+        "foreignRate": 37.02
+      },
+      {
+        "date": "20261106",
+        "open": 30100,
+        "high": 31850,
+        "low": 30100,
+        "close": 30950,
+        "volume": 51434,
+        "foreignRate": 37.04
+      },
+      {
+        "date": "20261109",
+        "open": 31100,
+        "high": 32000,
+        "low": 30450,
+        "close": 30800,
+        "volume": 28469,
+        "foreignRate": 37.05
+      },
+      {
+        "date": "20261110",
+        "open": 30900,
+        "high": 32900,
+        "low": 29300,
+        "close": 29850,
+        "volume": 58368,
+        "foreignRate": 37.05
+      },
+      {
+        "date": "20261111",
+        "open": 29750,
+        "high": 29800,
+        "low": 26600,
+        "close": 27150,
+        "volume": 375245,
+        "foreignRate": 36.63
+      },
+      {
+        "date": "20261112",
+        "open": 27150,
+        "high": 27300,
+        "low": 26150,
+        "close": 26500,
+        "volume": 53353,
+        "foreignRate": 36.63
+      },
+      {
+        "date": "20261113",
+        "open": 26450,
+        "high": 27000,
+        "low": 26000,
+        "close": 26200,
+        "volume": 45837,
+        "foreignRate": 36.63
+      },
+      {
+        "date": "20261116",
+        "open": 26200,
+        "high": 26600,
+        "low": 25200,
+        "close": 25550,
+        "volume": 75960,
+        "foreignRate": 36.62
+      },
+      {
+        "date": "20261117",
+        "open": 25050,
+        "high": 25400,
+        "low": 24400,
+        "close": 24650,
+        "volume": 54668,
+        "foreignRate": 36.65
+      },
+      {
+        "date": "20261118",
+        "open": 24600,
+        "high": 25950,
+        "low": 24050,
+        "close": 25650,
+        "volume": 44182,
+        "foreignRate": 36.67
+      },
+      {
+        "date": "20261119",
+        "open": 25450,
+        "high": 27100,
+        "low": 25150,
+        "close": 27050,
+        "volume": 116143,
+        "foreignRate": 36.72
+      },
+      {
+        "date": "20261120",
+        "open": 26300,
+        "high": 28300,
+        "low": 26300,
+        "close": 27400,
+        "volume": 85659,
+        "foreignRate": 36.77
+      },
+      {
+        "date": "20261123",
+        "open": 26450,
+        "high": 27300,
+        "low": 24700,
+        "close": 25450,
+        "volume": 85241,
+        "foreignRate": 36.74
+      },
+      {
+        "date": "20261124",
+        "open": 25500,
+        "high": 26150,
+        "low": 25150,
+        "close": 25800,
+        "volume": 22626,
+        "foreignRate": 36.75
+      },
+      {
+        "date": "20261125",
+        "open": 25650,
+        "high": 27400,
+        "low": 25500,
+        "close": 26800,
+        "volume": 43492,
+        "foreignRate": 36.78
+      },
+      {
+        "date": "20261126",
+        "open": 26750,
+        "high": 27850,
+        "low": 26750,
+        "close": 27200,
+        "volume": 30378,
+        "foreignRate": 36.77
+      },
+      {
+        "date": "20261127",
+        "open": 27150,
+        "high": 27800,
+        "low": 27050,
+        "close": 27650,
+        "volume": 31176,
+        "foreignRate": 36.77
+      },
+      {
+        "date": "20261130",
+        "open": 27550,
+        "high": 27800,
+        "low": 27000,
+        "close": 27400,
+        "volume": 33101,
+        "foreignRate": 36.76
+      },
+      {
+        "date": "20261201",
+        "open": 27050,
+        "high": 27350,
+        "low": 26550,
+        "close": 26850,
+        "volume": 43963,
+        "foreignRate": 36.74
+      },
+      {
+        "date": "20261202",
+        "open": 27000,
+        "high": 27700,
+        "low": 26550,
+        "close": 27400,
+        "volume": 38038,
+        "foreignRate": 36.72
+      },
+      {
+        "date": "20261203",
+        "open": 27750,
+        "high": 29100,
+        "low": 27450,
+        "close": 28300,
+        "volume": 138507,
+        "foreignRate": 36.87
+      },
+      {
+        "date": "20261204",
+        "open": 28050,
+        "high": 28450,
+        "low": 26650,
+        "close": 27000,
+        "volume": 72810,
+        "foreignRate": 36.81
+      },
+      {
+        "date": "20261207",
+        "open": 27000,
+        "high": 28200,
+        "low": 26350,
+        "close": 27850,
+        "volume": 52261,
+        "foreignRate": 36.86
+      },
+      {
+        "date": "20261208",
+        "open": 27850,
+        "high": 28900,
+        "low": 27450,
+        "close": 28450,
+        "volume": 33995,
+        "foreignRate": 36.83
+      },
+      {
+        "date": "20261209",
+        "open": 28350,
+        "high": 29300,
+        "low": 28350,
+        "close": 28750,
+        "volume": 29057,
+        "foreignRate": 36.86
+      },
+      {
+        "date": "20261210",
+        "open": 29000,
+        "high": 29500,
+        "low": 28250,
+        "close": 28950,
+        "volume": 32810,
+        "foreignRate": 36.88
+      },
+      {
+        "date": "20261211",
+        "open": 28500,
+        "high": 29800,
+        "low": 27500,
+        "close": 27850,
+        "volume": 74901,
+        "foreignRate": 36.9
+      },
+      {
+        "date": "20261214",
+        "open": 27900,
+        "high": 30700,
+        "low": 27900,
+        "close": 29700,
+        "volume": 127033,
+        "foreignRate": 37.05
+      },
+      {
+        "date": "20261215",
+        "open": 29700,
+        "high": 30700,
+        "low": 29000,
+        "close": 29600,
+        "volume": 71127,
+        "foreignRate": 37.09
+      },
+      {
+        "date": "20261216",
+        "open": 29600,
+        "high": 29650,
+        "low": 28300,
+        "close": 28650,
+        "volume": 39205,
+        "foreignRate": 37.26
+      },
+      {
+        "date": "20261217",
+        "open": 28500,
+        "high": 28550,
+        "low": 27400,
+        "close": 28100,
+        "volume": 48745,
+        "foreignRate": 37.22
+      },
+      {
+        "date": "20261218",
+        "open": 28400,
+        "high": 28550,
+        "low": 27850,
+        "close": 27900,
+        "volume": 19474,
+        "foreignRate": 37.22
+      },
+      {
+        "date": "20261221",
+        "open": 27900,
+        "high": 28250,
+        "low": 27450,
+        "close": 27850,
+        "volume": 24849,
+        "foreignRate": 37.21
+      },
+      {
+        "date": "20261222",
+        "open": 29200,
+        "high": 29200,
+        "low": 27550,
+        "close": 27750,
+        "volume": 13789,
+        "foreignRate": 37.22
+      },
+      {
+        "date": "20261223",
+        "open": 27450,
+        "high": 29500,
+        "low": 27450,
+        "close": 29250,
+        "volume": 57231,
+        "foreignRate": 37.23
+      },
+      {
+        "date": "20261224",
+        "open": 28950,
+        "high": 29450,
+        "low": 28600,
+        "close": 28900,
+        "volume": 39497,
+        "foreignRate": 37.23
+      }
+    ]
+  },
+  "companies": [
+    {
+      "code": "225570",
+      "name": "Nexon Games",
+      "color": "#22c55e",
+      "price": "7,910",
+      "change": "+4.49%",
+      "changeClass": "up",
+      "per": "N/A"
+    },
+    {
+      "code": "251270",
+      "name": "Netmarble",
+      "color": "#ef4444",
+      "price": "31,650",
+      "change": "-0.47%",
+      "changeClass": "down",
+      "per": "N/A"
+    },
+    {
+      "code": "036570",
+      "name": "NC",
+      "color": "#3b82f6",
+      "price": "183,300",
+      "change": "-0.81%",
+      "changeClass": "down",
+      "per": "N/A"
+    },
+    {
+      "code": "259960",
+      "name": "Krafton",
+      "color": "#f59e0b",
+      "price": "197,000",
+      "change": "-1.99%",
+      "changeClass": "down",
+      "per": "N/A"
+    },
+    {
+      "code": "263750",
+      "name": "Pearl Abyss",
+      "color": "#ec4899",
+      "price": "29,100",
+      "change": "-0.17%",
+      "changeClass": "down",
+      "per": "N/A"
+    }
+  ],
+  "perComparison": [],
+  "chartData": [
+    {
+      "date": "20261102",
+      "label": "11/2",
+      "price": 29700
+    },
+    {
+      "date": "20261103",
+      "label": "11/3",
+      "price": 30450
+    },
+    {
+      "date": "20261104",
+      "label": "11/4",
+      "price": 29700
+    },
+    {
+      "date": "20261105",
+      "label": "11/5",
+      "price": 31500
+    },
+    {
+      "date": "20261106",
+      "label": "11/6",
+      "price": 30950
+    },
+    {
+      "date": "20261109",
+      "label": "11/9",
+      "price": 30800
+    },
+    {
+      "date": "20261110",
+      "label": "11/10",
+      "price": 29850
+    },
+    {
+      "date": "20261111",
+      "label": "11/11",
+      "price": 27150
+    },
+    {
+      "date": "20261112",
+      "label": "11/12",
+      "price": 26500
+    },
+    {
+      "date": "20261113",
+      "label": "11/13",
+      "price": 26200
+    },
+    {
+      "date": "20261116",
+      "label": "11/16",
+      "price": 25550
+    },
+    {
+      "date": "20261117",
+      "label": "11/17",
+      "price": 24650
+    },
+    {
+      "date": "20261118",
+      "label": "11/18",
+      "price": 25650
+    },
+    {
+      "date": "20261119",
+      "label": "11/19",
+      "price": 27050
+    },
+    {
+      "date": "20261120",
+      "label": "11/20",
+      "price": 27400
+    },
+    {
+      "date": "20261123",
+      "label": "11/23",
+      "price": 25450
+    },
+    {
+      "date": "20261124",
+      "label": "11/24",
+      "price": 25800
+    },
+    {
+      "date": "20261125",
+      "label": "11/25",
+      "price": 26800
+    },
+    {
+      "date": "20261126",
+      "label": "11/26",
+      "price": 27200
+    },
+    {
+      "date": "20261127",
+      "label": "11/27",
+      "price": 27650
+    },
+    {
+      "date": "20261130",
+      "label": "11/30",
+      "price": 27400
+    },
+    {
+      "date": "20261201",
+      "label": "12/1",
+      "price": 26850
+    },
+    {
+      "date": "20261202",
+      "label": "12/2",
+      "price": 27400
+    },
+    {
+      "date": "20261203",
+      "label": "12/3",
+      "price": 28300
+    },
+    {
+      "date": "20261204",
+      "label": "12/4",
+      "price": 27000
+    },
+    {
+      "date": "20261207",
+      "label": "12/7",
+      "price": 27850
+    },
+    {
+      "date": "20261208",
+      "label": "12/8",
+      "price": 28450
+    },
+    {
+      "date": "20261209",
+      "label": "12/9",
+      "price": 28750
+    },
+    {
+      "date": "20261210",
+      "label": "12/10",
+      "price": 28950
+    },
+    {
+      "date": "20261211",
+      "label": "12/11",
+      "price": 27850
+    },
+    {
+      "date": "20261214",
+      "label": "12/14",
+      "price": 29700
+    },
+    {
+      "date": "20261215",
+      "label": "12/15",
+      "price": 29600
+    },
+    {
+      "date": "20261216",
+      "label": "12/16",
+      "price": 28650
+    },
+    {
+      "date": "20261217",
+      "label": "12/17",
+      "price": 28100
+    },
+    {
+      "date": "20261218",
+      "label": "12/18",
+      "price": 27900
+    },
+    {
+      "date": "20261221",
+      "label": "12/21",
+      "price": 27850
+    },
+    {
+      "date": "20261222",
+      "label": "12/22",
+      "price": 27750
+    },
+    {
+      "date": "20261223",
+      "label": "12/23",
+      "price": 29250
+    },
+    {
+      "date": "20261224",
+      "label": "12/24",
+      "price": 28900
+    }
+  ],
+  "indices": [
+    {
+      "code": "KOSPI",
+      "name": "KOSPI",
+      "price": "5246.43",
+      "change": "22.99",
+      "changePercent": "0.44",
+      "changeClass": "up"
+    },
+    {
+      "code": "KOSDAQ",
+      "name": "KOSDAQ",
+      "price": "737.23",
+      "change": "-3.30",
+      "changePercent": "-0.45",
+      "changeClass": "down"
+    }
+  ]
+}
