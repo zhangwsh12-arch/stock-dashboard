@@ -4,12 +4,12 @@
     "description": "韩国游戏股价看板 — 动态内容数据（新闻、对比图、分析文字模板）",
     "updatedAt": "2026-12-24",
     "note": "此文件由人工维护 + 自动抓取混合更新。自动抓取内容经中文翻译/关键词映射；韩语残留条目一律跳过；判重以原文 URL 为首要依据（译文措辞会随翻译引擎变化，不能作为唯一判重键）；Key 失效时英文标题作为 translationStatus=fallback 降级条目有限保留（每分类最多3条），以免资讯静默停更。",
-    "newsAutoUpdatedAt": "2026-12-24T09:02:06.158Z",
+    "newsAutoUpdatedAt": "2026-12-25T09:01:57.118Z",
     "newsAutoCount": {
-      "events": 15,
+      "events": 11,
       "industryNews": 1,
       "skippedUntranslated": 0,
-      "skippedByUrl": 24,
+      "skippedByUrl": 28,
       "fallback": 0
     },
     "newsManualBackfillAt": "2026-08-11T03:32:04.008Z",
@@ -2571,6 +2571,127 @@
   },
   "events": [
     {
+      "company": "Krafton",
+      "color": "#f59e0b",
+      "title": "<strong>Nexon、Krafton、Netmarble、NCSoft 化身圣诞老人……圣诞礼物大放送</strong>",
+      "source": "마이데일리",
+      "date": "12.24",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9OSVpEaVhkRE5rOHVvSFNLaWhPdmFBRjdvclE5OXpJMGJKMG5QUDBzdXJaU0ZJWlc1c3hwbG9jVFB2RFA2TFJZR1JULUg5Q2RSU2gxQjZ2YkpuMlN1Y0Mxdg?oc=5",
+      "rawTitle": "넥슨·크래프톤·넷마블·엔씨, 산타 변신…성탄 선물 보따리 대축제",
+      "publishedAt": "2026-12-24T23:00:00.000Z",
+      "fetchedAt": "2026-12-25T09:01:57.117Z"
+    },
+    {
+      "company": "Krafton",
+      "color": "#f59e0b",
+      "title": "<strong>NHN 涨超 5%……游戏股普遍走低，Krafton 跌超 1%</strong>",
+      "source": "CBC뉴스",
+      "date": "12.25",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mR2V5SmRUVXhtUmFXTk1VcnVZbGY4Zy0xaFpUYnU5UXFJaXFuc2N6WG1RblM5bGtOVE5JTVE4c2xyMFFYbDVfLWFwT0RTOHNuQkx2VjFzb3RabXpaeFZFUmx1Qjd6aE10?oc=5",
+      "rawTitle": "NHN 5%대 강세…게임주 대체로 밀려, 크래프톤 1%대 하락",
+      "publishedAt": "2026-12-25T02:00:00.000Z",
+      "fetchedAt": "2026-12-25T09:01:57.117Z"
+    },
+    {
+      "company": "Krafton",
+      "color": "#f59e0b",
+      "title": "<strong>Krafton 推出 inZOI 新 DLC《向着星星》及 12 月更新</strong>",
+      "source": "게임와이",
+      "date": "12.24",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4OTR5aUI1NVdpc2c0a2d0NE1fb3dfcE5jdHV2SW1aMUxoYTRfZmd5NEZrTWhtMVByd2E5OU5CVnhtc0x6RzBMSFFEdGlqbkNybW0xemdDZHNxNGlUVGJjMzBWWG50QzTSAWtBVV95cUxNZmJITHkyYlFhYkxtaDR5TXN0TWo2UTlRZ25zUTVMRDlVT283eG5SX2Qxb0JTSWFwZk9RUFJBUUczRm8xeF84SkJHcnk5VzNqek5ub1JPcFZLa2VySlZlaUlEWU1ZT041TGFrTQ?oc=5",
+      "rawTitle": "크래프톤, ‘인조이’ 신규 DLC ‘스타를 향해’와 12월 업데이트 선봬",
+      "publishedAt": "2026-12-24T21:45:32.000Z",
+      "fetchedAt": "2026-12-25T09:01:57.116Z"
+    },
+    {
+      "company": "Krafton",
+      "color": "#f59e0b",
+      "title": "<strong>PUBG UNITED 2026 活动页面开放</strong>",
+      "source": "pubgesports.com",
+      "date": "12.22",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9SUXB0aFdiaTZwamRGalBIbHdiU2lMMzV1VFBVMG9LYUtYT2FLQ1plTWI2eGctMEpKYzQ2V3plT3FwUlZRcmlidUU5TE95dw?oc=5",
+      "rawTitle": "PUBG UNITED 2026 이벤트 페이지 오픈",
+      "publishedAt": "2026-12-22T08:00:00.000Z",
+      "fetchedAt": "2026-12-25T09:01:57.116Z"
+    },
+    {
+      "company": "Krafton",
+      "color": "#f59e0b",
+      "title": "<strong>Krafton inZOI 扩展内容生态……能否成为接棒 PUBG 的 IP - Polinews</strong>",
+      "source": "폴리뉴스 Polinews",
+      "date": "12.25",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB5enU5V0JCX1VEeG1XY0E2djJnRDlrakd4SGJKalFiV1MyM3RUWTZFUzhDNjJPbF95X21TMHFiNnNRTWVFbG9fRXRlcVpoaURKamwwa3M0R184NzJkRzctUjFhYU1ZZlpRdmFXN0xB?oc=5",
+      "rawTitle": "크래프톤 인조이, 콘텐츠 생태계 확장···배틀그라운드 잇는 IP로 키울까 - 폴리뉴스 Polinews",
+      "publishedAt": "2026-12-25T08:18:58.000Z",
+      "fetchedAt": "2026-12-25T09:01:57.116Z"
+    },
+    {
+      "company": "Krafton",
+      "color": "#f59e0b",
+      "title": "<strong>PUBG: BATTLEGROUNDS 每周处罚情况公告（12/14~12/20）- 新闻 - PUBG: BATTLEGROUNDS</strong>",
+      "source": "PUBG: BATTLEGROUNDS",
+      "date": "12.22",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1TT3dYVW5Oc0l6Uk9sRGszbmV2d2VUVXhpclZnakhiN1hNRHZBUF9oR1Z6VUZkZGRFaG4wbFFwenU1U1l0?oc=5",
+      "rawTitle": "PUBG: BATTLEGROUNDS 주간 제재 현황 안내 (12/14~12/20) - 뉴스 - PUBG: 배틀그라운드 - PUBG: BATTLEGROUNDS",
+      "publishedAt": "2026-12-22T08:00:00.000Z",
+      "fetchedAt": "2026-12-25T09:01:57.116Z"
+    },
+    {
+      "company": "NC",
+      "color": "#3b82f6",
+      "title": "<strong>NCSoft Aion 北美服务终止……未公布原因 - SBS Biz</strong>",
+      "source": "SBS Biz",
+      "date": "12.23",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1fQ2U4cHo1LWVuMFROVHJnaGFmcjZNY2gyaUFNNl82YXFMVUxURDRoOG5RQTZSNEdUYUlCM2pIUlA3OUVFNVN2eGdrbWVxc0s2YVJV0gFYQVVfeXFMTnZIaTBoMjkzMGtCMXBUWXlRZUhlaU4yeFFSc3ZYMG8zMXUtMVd4bTg5ckU5SzlUelByRTNzUW1GYlJrU1pkcHgyVnZzeTRCQ0diMHl3RzVOUg?oc=5",
+      "rawTitle": "엔씨, '아이온' 북미 서비스 종료…사유는 안밝혀 - SBS Biz",
+      "publishedAt": "2026-12-23T00:25:00.000Z",
+      "fetchedAt": "2026-12-25T09:01:57.116Z"
+    },
+    {
+      "company": "NC",
+      "color": "#3b82f6",
+      "title": "<strong>NCSoft Aion 17 年后撤出北美服务</strong>",
+      "source": "IT조선",
+      "date": "12.23",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wWXk4aExHNFVpTXVMRTNPbmh1MDcwZ1VuR05PQ3NHVW40VTZwanBDWThWVHZCMWJHYkZtYnp5dVlnQUp4SW9vLVhPQ3E2MnhKQ09wT1dlcVd4VFNfWlVRWVpESWRPenVseFZxcUFiRXbSAXRBVV95cUxNWlh3QkppeXZJMzdNWlF4R0hPVURsekFnd2IxSzFCb0MwQ2lxdWhpNUJWemk5Y0JkeTNEZ0djWm56UF9VN2hZUkc0VUozUkNmaDcyUHc2MUFrcl95RFdobHcyakhyemswbTJwN1Zva1hSU3NlYg?oc=5",
+      "rawTitle": "엔씨 ‘아이온’, 17년 만에 북미 서비스 접는다",
+      "publishedAt": "2026-12-23T02:41:12.000Z",
+      "fetchedAt": "2026-12-25T09:01:57.115Z"
+    },
+    {
+      "company": "NC",
+      "color": "#3b82f6",
+      "title": "<strong>NCSoft Aion 北美服务终止……17 年后关闭服务器</strong>",
+      "source": "자본시장뉴스",
+      "date": "12.23",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50WDd6clJBRzVYUDFmZzFfSHVlRlJPbVo0QlVBZXRNN0Z3eE5MZUlBTjl2aVR3bS1zR1hveld1Q090dktWOHZaZllrdE9VMXZ3VTE5eFNsaU9YNGNabjF5NE91RGpWOFlQ?oc=5",
+      "rawTitle": "엔씨 아이온 북미 서비스 종료…17년 만에 서버 닫는다",
+      "publishedAt": "2026-12-23T02:40:00.000Z",
+      "fetchedAt": "2026-12-25T09:01:57.115Z"
+    },
+    {
+      "company": "Nexon",
+      "color": "#22c55e",
+      "title": "<strong>五年长青的 Blue Archive……二次元 IP 影响力全面扩大</strong>",
+      "source": "아이뉴스24",
+      "date": "12.24",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE44eG1sMWZhUVR3RGtyY2hqQUdicVJuQUloYXJQX21nQnEyOWNfM3Z1cVlEVC1ZNVMwYklLMWZndTh5dy1CLUprMHZFYw?oc=5",
+      "rawTitle": "5년 롱런 '블루 아카이브'…서브컬처 IP 영향력 전방위 확대",
+      "publishedAt": "2026-12-24T22:00:00.000Z",
+      "fetchedAt": "2026-12-25T09:01:57.115Z"
+    },
+    {
+      "company": "Nexon",
+      "color": "#22c55e",
+      "title": "<strong>五年积累的粉丝群成为商业资产……Blue Archive 的又一次成长</strong>",
+      "source": "파이낸셜포스트",
+      "date": "12.24",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE90Vy12cTlUbW5ibjA5c0IxSlVJSTY1aUlRSVhGenFTMThnTU9RQkZ4c2VDM0JlLTMxZGsxWTM4U3RzRTYtaTR2Rk9tblpCSUpmMnBkZkt2QjQ3NS1Yb1dYZGJjT3RKZ0dRWHk5VnN3aklKa3h3?oc=5",
+      "rawTitle": "5년 쌓은 팬덤이 사업 자산으로...'블루 아카이브'의 또 다른 성장",
+      "publishedAt": "2026-12-24T23:45:23.000Z",
+      "fetchedAt": "2026-12-25T09:01:57.114Z"
+    },
+    {
       "company": "Pearl Abyss",
       "color": "#a855f7",
       "title": "<strong>凭《Crimson Desert》起飞的Pearl Abyss，将以《DokeV》巩固地位</strong>",
@@ -4648,130 +4769,20 @@
       "rawTitle": "크래프톤, 세계 3대 AI 학회 '뉴립스'서 논문 9편 채택",
       "publishedAt": "2026-12-07T06:00:01.000Z",
       "fetchedAt": "2026-12-07T09:01:58.734Z"
-    },
-    {
-      "company": "NC",
-      "color": "#3b82f6",
-      "title": "<strong>NCSoft《Astrae Oratio》在AGF为热销做最后冲刺</strong>",
-      "source": "공공뉴스",
-      "date": "12.04",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kOFlxS0J5RXgyV1V1Z1RtRzh4QlRfMWNmX1JteUJyWHU2QkNuR0R2d0N5aFVMdUN4a0UwTzU5VmEweGJNTGk5NmZLYklWb3lrZWRtZmZ0dmx4UlgzbFdIaGxJU1JhWmVzaFHSAW5BVV95cUxPeFh4ZnlCSjlIeDlJSkxUY3VBczBRSWZZekhNbjdRQnlWTlFLVnk5d0R6STV2WUdJWExlVGtwM2U3Mi1hY0RpN2hQdTlVb1BXVU8wLTJtb0U1UElnbTBWVkl6SlJhRVdycDBPNm83QQ?oc=5",
-      "rawTitle": "엔씨 ‘아스오라’, AGF서 흥행 위한 막판 담금질",
-      "publishedAt": "2026-12-04T08:49:10.000Z",
-      "fetchedAt": "2026-12-07T09:01:58.734Z"
-    },
-    {
-      "company": "NC",
-      "color": "#3b82f6",
-      "title": "<strong>NCSoft在现有IP竞争力上增添新品类……攻略全球市场</strong>",
-      "source": "리버티코리아포스트",
-      "date": "12.03",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hR095WWlNS29iZ3RnbWgwXzVrNnpDaXVQME85OXVJSmRwUC0wa2hsYldKRG1hNms2UTJmdlR3dE9kSFJ5QmNoRllncV9GaTZISTNabjZTUW41YW10Tm94VU4xd9IBZ0FVX3lxTFBKcTdwd3FxSmU0MVRoU0t6TlVxMkQ2ME1XUkxwa1Q5dnVKV1pDSmJJSVlZakkxVV9RdW1kcVdlZldTbXE4VkxueURlUUVnYTFsWkxtTy1ZRHl6UzBCSG94QmlBQUwxMWM?oc=5",
-      "rawTitle": "엔씨, 기존 IP 경쟁력에 새 장르 더한다…글로벌 시장 공략",
-      "publishedAt": "2026-12-03T07:36:52.000Z",
-      "fetchedAt": "2026-12-07T09:01:58.734Z"
-    },
-    {
-      "company": "NC",
-      "color": "#3b82f6",
-      "title": "<strong>“共80台试玩空间仍排4小时长队”……NCSoft《Astrae Oratio》在AGF 2026存在感“凸显”</strong>",
-      "source": "청년일보",
-      "date": "12.05",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GRjdLdWhZWG02ZTFDODZpMDhrTzhYUmZBTVV4NUpnbzEwRm5ZWlFKLTh6eDhnQlg2ZEhfbG41WXpEeU9mdXdxSy1mMHdGZE4xYU9qNmYxUVkwMmMxWWQtZU5LZU9fU1k?oc=5",
-      "rawTitle": "\"총 80대 시연 공간에도 4시간 대기 행렬\"…엔씨 '아스트라에 오라티오', AGF 2026서 존재감 '우뚝'",
-      "publishedAt": "2026-12-05T08:00:00.000Z",
-      "fetchedAt": "2026-12-07T09:01:58.734Z"
-    },
-    {
-      "company": "NC",
-      "color": "#3b82f6",
-      "title": "<strong>NC博客</strong>",
-      "source": "NC",
-      "date": "12.05",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB1aVV4N3RoMWJnQ1A3ZVdRQ1dHNnBJTE5tQk1GOFVFWVNqREdfOTlvYS1oSzBNelpxY190bzNHX05EcVBYWjlnTjI2cXhZLXd3R0hUOW5JUEJUbGQyNGNabEdSZw?oc=5",
-      "rawTitle": "NC블로그",
-      "publishedAt": "2026-12-05T01:01:24.000Z",
-      "fetchedAt": "2026-12-07T09:01:58.734Z"
-    },
-    {
-      "company": "NC",
-      "color": "#3b82f6",
-      "title": "<strong>NCSoft《天堂M》《Aion(Aion(Aion(永恒之塔)))》再攻中国市场……这次能否奏效</strong>",
-      "source": "아시아경제",
-      "date": "12.07",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yREhIczdjRXhuZEhkS0V3aWx2aHVMOHRhc0pmc0V4VDdlUGhMcWMxcHN5bXhQMFNfRzlOMmtfVG5aNnVOaDRLd19pOGN6eURSLXdYX1dZLTdkcnJiTUtoZg?oc=5",
-      "rawTitle": "엔씨 '리니지M'·'아이온' 中 재공략…이번엔 통할까",
-      "publishedAt": "2026-12-07T01:18:00.000Z",
-      "fetchedAt": "2026-12-07T09:01:58.734Z"
-    },
-    {
-      "company": "NC",
-      "color": "#3b82f6",
-      "title": "<strong>NCSoft瞄准3万亿韩元营收，以《天堂》《Aion(Aion(Aion(永恒之塔)))》攻略中国市场</strong>",
-      "source": "뷰어스",
-      "date": "12.07",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4wSzcxUUwxMWswZERfRHJGNHNqTHp0R1VRVnBadWs1ZHFIaC1TMXU0bjc4cG51SkpWZlZTU2h3NmtFTTYyay1Cb29WRWQ4WkhHb0N0Y3V4SS0?oc=5",
-      "rawTitle": "'매출 3조' 노리는 엔씨, '리니지·아이온' 앞세워 中 공략",
-      "publishedAt": "2026-12-07T02:41:26.000Z",
-      "fetchedAt": "2026-12-07T09:01:58.733Z"
-    },
-    {
-      "company": "Krafton",
-      "color": "#f59e0b",
-      "title": "<strong>Krafton 扩展 PUBG IP，推出服饰与配饰</strong>",
-      "source": "헤럴드경제",
-      "date": "11.30",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JbUhZd2U3MFFoZ3ZZNlNaZjEwVTNHTzU0MHdOdk9NZHhFNDIzYzJtaEN3WnpvbXRiUjV3WWxfMHVvLU9lWE1EYUhZZ1JUUDlMM3hMQzln?oc=5",
-      "rawTitle": "크래프톤, ‘배틀그라운드’ IP 확장…의류·액세서리 선보인다",
-      "publishedAt": "2026-11-30T01:02:32.000Z",
-      "fetchedAt": "2026-12-04T09:02:10.327Z"
-    },
-    {
-      "company": "Krafton",
-      "color": "#f59e0b",
-      "title": "<strong>IVE 今日(2日)发行 PUBG 合作新曲 Renegade</strong>",
-      "source": "매일경제",
-      "date": "12.04",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4wUXlUYi1DS0lvR00zWjBZUDlXc0NSeWt5dFhFUGRwRVc1TXlPZmdxM0J4SU9EY19fRE0zVVcyQl9ZSmhEV0xJeE9tS3FGUHJtV2RF?oc=5",
-      "rawTitle": "아이브, 오늘(2일) PUBG 협업 신곡 ‘레니게이드’ 발매",
-      "publishedAt": "2026-12-04T00:53:16.000Z",
-      "fetchedAt": "2026-12-04T09:02:10.326Z"
-    },
-    {
-      "company": "Krafton",
-      "color": "#f59e0b",
-      "title": "<strong>Krafton 决定向新子公司 Krafton Grid 出资，期待全面构建自有AI</strong>",
-      "source": "굿모닝경제",
-      "date": "12.03",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxYmZObmRScU9kRWZweEJOS3NTTVhod2t5MDE2d1RyYU1EcGNZOG01S3lBa2V2M3dLb3pvdFpKc2xTcjNXLUUtWWY4anVSWUpxenNmUEhZTTJ1VU5XQXA5Tm45dDJUQ240alRZYw?oc=5",
-      "rawTitle": "크래프톤, 신규 종속법인 크래프톤 그리드 출자 결정… 자체 AI 구축 본격화 기대",
-      "publishedAt": "2026-12-03T21:30:00.000Z",
-      "fetchedAt": "2026-12-04T09:02:10.326Z"
-    },
-    {
-      "company": "Krafton",
-      "color": "#f59e0b",
-      "title": "<strong>Krafton Neon Giant 的 The Ascent Nintendo Switch 2 终极版正式发售</strong>",
-      "source": "CNB뉴스",
-      "date": "12.04",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9BMk9RdnBlT2RidGJyaVRJcVY5dzBuRjZHRFduMDVvY0JTTEl5SmY2cGhDMmV2TXZVRzZMZXpwLUhraHplbGhTU3RhbUk1ZWIteG1wSU5UNGpiT1hwdWltQzhJR3c5TElhVVY0?oc=5",
-      "rawTitle": "크래프톤 네온 자이언트, ‘디 어센트’ 닌텐도 스위치 2 얼티밋 에디션 정식 출시",
-      "publishedAt": "2026-12-04T01:47:05.000Z",
-      "fetchedAt": "2026-12-04T09:02:10.326Z"
-    },
-    {
-      "company": "Krafton",
-      "color": "#f59e0b",
-      "title": "<strong>[评测] Krafton 推出冒险来世平台跳跃游戏 Waltz and Jam</strong>",
-      "source": "녹색경제신문",
-      "date": "12.04",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5IWTRDSW1nR1RibUFxcW9qSVZiZFVPRWYtak84U3ZmOWcyNmJSdnVJaWQ0VDYyazc5eEFnQVBPMGNyUld0MFlpZUtraFlYVTd4UFFkZUNwdjBFVWRJYWYwWEV2SnU1QmFs?oc=5",
-      "rawTitle": "[리뷰] 크래프톤, 사후 세계를 모험하는 플랫포머 게임 ‘왈츠앤잼’",
-      "publishedAt": "2026-12-04T08:04:20.000Z",
-      "fetchedAt": "2026-12-04T09:02:10.325Z"
     }
   ],
   "industryNews": [
+    {
+      "company": "六大游戏公司",
+      "color": "#6b7280",
+      "title": "<strong>AI 改变开发生态，PC·主机市场走出低迷……K-游戏有望反弹</strong>",
+      "source": "지디넷코리아",
+      "date": "12.25",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41WkpfSWpDdGNzZ3pmaFEyaUhOS28zcDNXWENGeFlQY3BrT1pHSWlVZ1g1Zkt2Zi1XeUdCRzNCNFduN1BKZ19PeVdIcmU5NXh6UGM5Umdn?oc=5",
+      "rawTitle": "AI가 바꾼 개발 생태계, 침체 벗어난 PC·콘솔 시장…K-게임 반등 기대",
+      "publishedAt": "2026-12-25T00:04:37.000Z",
+      "fetchedAt": "2026-12-25T09:01:57.117Z"
+    },
     {
       "company": "六大游戏公司",
       "color": "#6b7280",
@@ -6744,14 +6755,6 @@
       "source": "v.daum.net",
       "date": "09.22",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1yR1ZvdG1RMFhhRWl5cDktZE9JYVhEOFRxLTNzckx4bExFcEdGb1p6cGdmZFk3bDNBaHZOLWRyN1RIc09KVmNDU2Yzc1N4VHM?oc=5"
-    },
-    {
-      "company": "六大游戏公司",
-      "color": "#6b7280",
-      "title": "<strong>游戏行业也无法幸免的黑客攻击…信息泄露损失扩大</strong>",
-      "source": "데일리한국",
-      "date": "09.23",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9yZ01xd2RmdFl3M3RtWHNnUjVFdlBMdzlvMHg5eEcwSFZiMHJ3Y3NFQjRlZXhEV09hbDJUMG5uOHE5QTB1Qmp6bW93ZGpReGFCUmpuZnh3WnBCcmJFZGNRbFlSRVdIWmM0aGI2dFhic9IBc0FVX3lxTE1pRzNNWjlWZjBNMXUxd1JQV1lkdGVjQnhqX0NtclpJUzRobEhGNjdtYzQ2MW5Qdi1sX3JlWndfSWowV1ktTXBqQklvaEVZWExkUzNzZXEzX3JjdHZUd1plWVhpcWo4U3dhbUwyQnVCX1RhbFk?oc=5"
     }
   ]
 }
